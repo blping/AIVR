@@ -1,0 +1,63 @@
+
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ollama/gpt-oss:120b",
+  "providers": {
+    "ollama": {
+      "settings": {
+        "baseURL": "http://192.168.100.119:11434/v1"
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "unity": {
+        "type": "local",
+        "command": [
+          "C:\\Users\\logic\\AppData\\Local\\Unity\\bin\\unity.exe",
+          "mcp",
+          "--project-path",
+          "D:\\AIVR\\testMCP2"
+        ],
+        "cwd": "D:\\AIVR\\testMCP2",
+        "codemode": false
+      },
+      "metavr": {
+        "type": "local",
+        "command": [
+          "C:\\Users\\logic\\.metavr\\bin\\metavr.exe",
+          "mcp",
+          "server",
+          "--update"
+        ],
+        "disabled": false
+      },
+      "operator": {
+        "type": "local",
+        "command": [
+          "cmd.exe",
+          "/c",
+          "npx.cmd",
+          "-y",
+          "mcp-remote@0.16.5",
+          "http://127.0.0.1:8720/sse",
+          "--transport",
+          "sse-only",
+          "--allow-http"
+        ],
+        "cwd": "D:\\AIVR\\testMCP2",
+        "codemode": false
+      },
+      "unity-runtime": {
+        "type": "local",
+        "command": [
+          "node",
+          "D:\\AIVR\\runtime-mcp\\server.mjs"
+        ],
+        "cwd": "D:\\AIVR\\runtime-mcp",
+        "enabled": true,
+        "timeout": 30000
+      }
+    }
+  }
+}

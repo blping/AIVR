@@ -1,0 +1,220 @@
+{
+  "storyboard_id": "ELECTRICAL_SAFETY_TRAINING",
+  "document": {
+    "project_title": "Electrical Safety Training VR",
+    "page_count_declared": 10,
+    "pages_supplied": [1],
+    "pages_processed": [1]
+  },
+  "pages": [
+    {
+      "page_id": "PAGE_001",
+      "page_number": 1,
+      "cuts_detected": 6,
+      "frames": [
+        {
+          "cut_id": "CUT_001",
+          "reading_order": 1,
+          "source_region": { "description": "Row 1, Column 1" },
+          "text_content": {
+            "heading": { "text": "CUT: 1", "status": "explicit" },
+            "visual_text": ["Electrical Safety Training", "SKIP", "NEXT"],
+            "script": ["Welcome to the Electrical Safety Training. This training dedicated to such important topic as maintaining safety at the workplace, Helping employee eliminate hazardous conditions and avoiding them."],
+            "tips": [],
+            "dialogue": [],
+            "actions": ["Click \"NEXT\" to proceed to a next step.", "Click \"SKIP\" to proceed to next module."],
+            "ui_labels": ["SKIP", "NEXT"]
+          },
+          "visual_analysis": {
+            "summary": "Title screen with header text and two navigation buttons at the bottom right of the UI frame.",
+            "objects": ["Title Panel", "SKIP Button", "NEXT Button", "Text Placeholder Lines"],
+            "relationships": "Buttons positioned side-by-side at the lower right corner.",
+            "layout": "Centered screen container",
+            "changes_from_previous_cut": null
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Module introduction and orientation", "status": "inferred" },
+            "key_message": { "value": "Importance of workplace electrical safety", "status": "explicit" },
+            "learner_action": { "value": "Select NEXT to continue or SKIP to bypass intro", "status": "explicit" }
+          },
+          "vr_requirements": [
+            { "id": "VR_REQ_001", "type": "UI", "description": "Title screen UI panel with title text and action buttons", "status": "explicit" },
+            { "id": "VR_REQ_002", "type": "Navigation", "description": "NEXT button advances to CUT_002; SKIP button advances to next module", "status": "explicit" }
+          ],
+          "unknowns": ["Target scene environment backdrop behind the UI overlay"],
+          "clarification_questions": ["Does 'SKIP' jump to practical sessions (after CUT_006) or to Page 2?"]
+        },
+        {
+          "cut_id": "CUT_002",
+          "reading_order": 2,
+          "source_region": { "description": "Row 1, Column 2" },
+          "text_content": {
+            "heading": { "text": "CUT: 2", "status": "explicit" },
+            "visual_text": ["Lesson", "START LESSON"],
+            "script": ["Before we get into the practical sessions, let's learn some electrical safety lessons."],
+            "tips": [],
+            "dialogue": [],
+            "actions": ["Click \"START LESSON\" to proceed to a next step."],
+            "ui_labels": ["START LESSON"]
+          },
+          "visual_analysis": {
+            "summary": "Lesson transition card introducing theoretical safety lessons.",
+            "objects": ["Lesson Panel", "START LESSON Button", "Text Lines"],
+            "relationships": "Single primary button centered at the lower right.",
+            "layout": "Centered screen container",
+            "changes_from_previous_cut": "Title changes to 'Lesson', single action button replaces SKIP/NEXT."
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Transition from intro to core theory lessons", "status": "inferred" },
+            "key_message": { "value": "Prerequisite knowledge prior to practical sessions", "status": "explicit" },
+            "learner_action": { "value": "Click START LESSON to begin tip cards", "status": "explicit" }
+          },
+          "vr_requirements": [
+            { "id": "VR_REQ_003", "type": "UI", "description": "Introductory lesson card", "status": "explicit" },
+            { "id": "VR_REQ_004", "type": "Navigation", "description": "START LESSON button advances to CUT_003", "status": "explicit" }
+          ],
+          "unknowns": [],
+          "clarification_questions": []
+        },
+        {
+          "cut_id": "CUT_003",
+          "reading_order": 3,
+          "source_region": { "description": "Row 1, Column 3" },
+          "text_content": {
+            "heading": { "text": "CUT: 3", "status": "explicit" },
+            "visual_text": ["Lesson 1.", "UNDERSTAND"],
+            "script": ["Tip #1: Make sure electrical plugs fit snugly into outlets"],
+            "tips": ["Tip #1: Make sure electrical plugs fit snugly into outlets"],
+            "dialogue": ["Loose-fitting plugs can cause overheating and fires. A loose connection cannot carry much current without getting hot."],
+            "actions": ["Click \"UNDERSTAND\" to proceed to a next step."],
+            "ui_labels": ["UNDERSTAND"]
+          },
+          "visual_analysis": {
+            "summary": "Lesson 1 card displaying an illustration of a plug inserted into a wall outlet.",
+            "objects": ["Plug and Outlet Diagram", "Lesson 1 Header", "UNDERSTAND Button"],
+            "relationships": "Diagram anchored top center inside the card area.",
+            "layout": "Card layout with graphic box and subtext",
+            "changes_from_previous_cut": "Displays specific tip illustration and UNDERSTAND button."
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Identify proper plug fitment to prevent overheating", "status": "explicit" },
+            "key_message": { "value": "Loose connections lead to current heat buildup and fire hazards", "status": "explicit" },
+            "learner_action": { "value": "Acknowledge message by pressing UNDERSTAND", "status": "explicit" }
+          },
+          "vr_requirements": [
+            { "id": "VR_REQ_005", "type": "UI", "description": "Lesson 1 Card displaying Tip #1 text, Dialogue, graphic illustration, and UNDERSTAND button", "status": "explicit" },
+            { "id": "VR_REQ_006", "type": "Asset", "description": "2D diagram or 3D visual preview of plug in outlet", "status": "inferred" }
+          ],
+          "unknowns": ["Whether graphic box contains a 2D static texture or an interactive 3D model"],
+          "clarification_questions": []
+        },
+        {
+          "cut_id": "CUT_004",
+          "reading_order": 4,
+          "source_region": { "description": "Row 2, Column 1" },
+          "text_content": {
+            "heading": { "text": "CUT: 4", "status": "explicit" },
+            "visual_text": ["Lesson 2", "UNDERSTAND"],
+            "script": ["Tip #2: Never overload an electrical socket with too many plugs"],
+            "tips": ["Tip #2: Never overload an electrical socket with too many plugs"],
+            "dialogue": ["Too much current will cause the wires to get hot. If the cord, plug, or outlet feels warm, it may be overloaded, and can be a fire hazard."],
+            "actions": ["Click \"UNDERSTAND\" to proceed to a next step."],
+            "ui_labels": ["UNDERSTAND"]
+          },
+          "visual_analysis": {
+            "summary": "Lesson 2 card illustrating a multi-tap adapter overloaded with multiple plugs.",
+            "objects": ["Overloaded Power Socket Diagram", "Lesson 2 Header", "UNDERSTAND Button"],
+            "relationships": "Multiple plug icons converging into a single outlet block.",
+            "layout": "Card layout with graphic box and subtext",
+            "changes_from_previous_cut": "Content updates to Lesson 2 graphics and text."
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Recognize hazards of overloaded electrical sockets", "status": "explicit" },
+            "key_message": { "value": "Excess current causes wire heating and fire hazard", "status": "explicit" },
+            "learner_action": { "value": "Acknowledge message by pressing UNDERSTAND", "status": "explicit" }
+          },
+          "vr_requirements": [
+            { "id": "VR_REQ_007", "type": "UI", "description": "Lesson 2 Card displaying Tip #2 text, Dialogue, graphic illustration, and UNDERSTAND button", "status": "explicit" }
+          ],
+          "unknowns": [],
+          "clarification_questions": []
+        },
+        {
+          "cut_id": "CUT_005",
+          "reading_order": 5,
+          "source_region": { "description": "Row 2, Column 2" },
+          "text_content": {
+            "heading": { "text": "CUT: 5", "status": "explicit" },
+            "visual_text": ["Lesson 3", "UNDERSTAND"],
+            "script": ["Tip #3: Replace or repair damaged socket"],
+            "tips": ["Tip #3: Replace or repair damaged socket"],
+            "dialogue": ["Irregular operation is a sign of damage to electrical parts. Damaged socket can become a shock or fire hazard."],
+            "actions": ["Click \"UNDERSTAND\" to proceed to a next step."],
+            "ui_labels": ["UNDERSTAND"]
+          },
+          "visual_analysis": {
+            "summary": "Lesson 3 card showing damaged/cracked socket faceplate transitioning to replacement unit.",
+            "objects": ["Damaged Socket Diagram", "Arrow Symbol", "Replacement Socket Unit", "UNDERSTAND Button"],
+            "relationships": "Damaged unit on left points via arrow to replacement unit on right.",
+            "layout": "Card layout with graphic comparison",
+            "changes_from_previous_cut": "Content updates to Lesson 3 graphics and text."
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Identify damaged socket signs and necessity of repair/replacement", "status": "explicit" },
+            "key_message": { "value": "Irregular operation/damage increases shock and fire risk", "status": "explicit" },
+            "learner_action": { "value": "Acknowledge message by pressing UNDERSTAND", "status": "explicit" }
+          },
+          "vr_requirements": [
+            { "id": "VR_REQ_008", "type": "UI", "description": "Lesson 3 Card displaying Tip #3 text, Dialogue, comparison graphic, and UNDERSTAND button", "status": "explicit" }
+          ],
+          "unknowns": [],
+          "clarification_questions": []
+        },
+        {
+          "cut_id": "CUT_006",
+          "reading_order": 6,
+          "source_region": { "description": "Row 2, Column 3" },
+          "text_content": {
+            "heading": { "text": "CUT: 6", "status": "explicit" },
+            "visual_text": ["Lesson 4", "UNDERSTAND"],
+            "script": ["Tip #4: Keep the junction box away from dust to prevent burn"],
+            "tips": ["Tip #4: Keep the junction box away from dust to prevent burn"],
+            "dialogue": ["Dust may be a by-product of manufacturing processes involving combustible raw materials, which can cause explosion."],
+            "actions": ["Click \"UNDERSTAND\" to proceed to a next step."],
+            "ui_labels": ["UNDERSTAND"]
+          },
+          "visual_analysis": {
+            "summary": "Lesson 4 card illustrating a junction box with dust accumulation icon/warning callout.",
+            "objects": ["Junction Box Diagram", "Dust/Hazard Icon", "UNDERSTAND Button"],
+            "relationships": "Warning badge overlapping junction box graphic.",
+            "layout": "Card layout with graphic box and subtext",
+            "changes_from_previous_cut": "Content updates to Lesson 4 graphics and text."
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Understand explosive risk of dust buildup on electrical junction boxes", "status": "explicit" },
+            "key_message": { "value": "Combustible dust at electrical boxes creates explosion/burn risks", "status": "explicit" },
+            "learner_action": { "value": "Acknowledge message by pressing UNDERSTAND", "status": "explicit" }
+          },
+          "vr_requirements": [
+            { "id": "VR_REQ_009", "type": "UI", "description": "Lesson 4 Card displaying Tip #4 text, Dialogue, graphic illustration, and UNDERSTAND button", "status": "explicit" }
+          ],
+          "unknowns": ["Next destination after CUT_006 UNDERSTAND button click (Page 2 / practical lab)"],
+          "clarification_questions": ["What screen loads after CUT_006?"]
+        }
+      ]
+    }
+  ],
+  "global_notes": [
+    "CUT_001 through CUT_006 follow a standardized UI card flow.",
+    "Voiceover/audio narration should trigger matching the 'Dialogue' field per card.",
+    "Interaction relies on screen button confirmation ('NEXT', 'START LESSON', 'UNDERSTAND')."
+  ],
+  "validation": {
+    "all_supplied_pages_accounted_for": true,
+    "all_detected_cuts_accounted_for": true,
+    "text_review_completed": true,
+    "visual_review_completed": true,
+    "json_valid": true,
+    "issues": []
+  }
+}

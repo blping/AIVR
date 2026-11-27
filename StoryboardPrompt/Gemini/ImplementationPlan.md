@@ -1,0 +1,1 @@
+The storyboard on Page 1 specifies a sequential narrative presentation framework. Rather than spawning 6 separate Unity scenes, all 6 CUTs should be realized within a single core UI view / state controller that dynamically swaps text content, diagram illustrations, and button bindings across state transitions.

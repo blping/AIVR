@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eff2ab1bcf5a38344bad360376836461, type: 3}
+  m_Name: InstructionCardSample
+  m_EditorClassIdentifier: Assembly-CSharp::InstructionCardData
+  title: '"CUT: 1"'
+  tipScript: '"Welcome to the Electrical Safety Training. This training dedicated to such important topic as maintaining safety at the workplace, Helping employee eliminate hazardous conditions and avoiding them."'
+  dialogueBody: 
+  illustration: {fileID: 0}
+  buttonLabels:
+  - '"NEXT"'
+  - '"SKIP"'

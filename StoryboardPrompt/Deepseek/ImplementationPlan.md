@@ -1,0 +1,1 @@
+Because this is a storyboard for a VR training module, the chunks are designed to build a reusable UI framework for the lesson screens, rather than hardcoding 6 separate scenes.

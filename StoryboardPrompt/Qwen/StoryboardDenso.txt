@@ -1,0 +1,1260 @@
+🎬 AIVR Storyboard Analysis - test2.png (Updated 2026-11-26)
+📊 Document Summary
+{
+  "storyboard_id": "WORK_AT_HEIGHT_SAFETY_TRAINING",
+  "document": {
+    "project_title": "DENSO Safety Training VR",
+    "scenario_label": "SCENARIO 1",
+    "page_count_declared": "Unknown (requires clarification)",
+    "pages_supplied": [1],
+    "pages_processed": [1]
+  },
+  "document_structure": {
+    "layout_description": "Two-column grid with header spanning both columns. Top half contains two dialog panels; bottom half contains two developer notes.",
+    "regions_detected": 2,
+    "regions": [
+      {
+        "region_id": "REGION_TOP_UI",
+        "source_page_id": "PAGE_001",
+        "reading_order": 1,
+        "source_bounds_normalized": null,
+        "visible_label": "WORK AT HEIGHT - Dialog Panels",
+        "content_summary": "Two UI dialog screens for training introduction and safety information",
+        "element_ids": ["DIALOGUE_PANEL_001", "BUTTON_START_TRAINING_001", "DIALOGUE_PANEL_002", "BUTTON_UNDERSTAND_001"],
+        "relationships": [],
+        "status": "explicit"
+      },
+      {
+        "region_id": "REGION_BOTTOM_NOTES",
+        "source_page_id": "PAGE_001",
+        "reading_order": 2,
+        "source_bounds_normalized": null,
+        "visible_label": "Developer Notes - Behavior & Content Description",
+        "content_summary": "Two text panels describing user flow and training content requirements",
+        "element_ids": ["NOTE_BEHAVIOR_003", "NOTE_CONTENT_004"],
+        "relationships": [],
+        "status": "explicit"
+      }
+    ]
+  },
+  "elements": [
+    {
+      "element_id": "TITLE_SCENARIO_001",
+      "category": "DOCUMENT_LAYOUT",
+      "name": "SCENARIO 1",
+      "source_region_id": null,
+      "source_reference": "PAGE_001 - Top-left header",
+      "description": "Document/page title indicating scenario number",
+      "implementation_required": false,
+      "render_as_ui": false,
+      "implementation_target": "reference_only",
+      "related_element_ids": [],
+      "evidence_status": "explicit",
+      "notes": [
+        "Page identifier only - not rendered as Unity UI"
+      ]
+    },
+    {
+      "element_id": "TITLE_WORKHEADER_001",
+      "category": "DOCUMENT_LAYOUT",
+      "name": "WORK AT HEIGHT",
+      "source_region_id": null,
+      "source_reference": "PAGE_001 - Top-right header",
+      "description": "Document section header indicating training topic",
+      "implementation_required": false,
+      "render_as_ui": false,
+      "implementation_target": "reference_only",
+      "related_element_ids": [],
+      "evidence_status": "explicit",
+      "notes": [
+        "Topic label only - not rendered as Unity UI"
+      ]
+    },
+    {
+      "element_id": "DIALOGUE_PANEL_001",
+      "category": "UI_SCREEN",
+      "name": "Training Start Dialog",
+      "source_region_id": "REGION_TOP_UI",
+      "source_reference": "PAGE_001 - Top-left panel",
+      "description": "Introduction dialog with Start button to begin training",
+      "implementation_required": true,
+      "render_as_ui": true,
+      "implementation_target": "unity_ui",
+      "related_element_ids": ["BUTTON_START_TRAINING_001"],
+      "evidence_status": "explicit",
+      "notes": [
+        "Requires Canvas configuration inspection before implementing"
+      ]
+    },
+    {
+      "element_id": "BUTTON_START_TRAINING_001",
+      "category": "UI_COMPONENT",
+      "name": "Start Training Button",
+      "source_region_id": "REGION_TOP_UI",
+      "source_reference": "PAGE_001 - Top-left panel bottom",
+      "description": "Call-to-action button to initiate training sequence",
+      "implementation_required": true,
+      "render_as_ui": true,
+      "implementation_target": "unity_ui",
+      "related_element_ids": ["DIALOGUE_PANEL_001"],
+      "evidence_status": "explicit",
+      "notes": [
+        "Interaction modality requires clarification (gaze/controller/hand-tracking)"
+      ]
+    },
+    {
+      "element_id": "DIALOGUE_PANEL_002",
+      "category": "UI_SCREEN",
+      "name": "Safety Information Dialog",
+      "source_region_id": "REGION_TOP_UI",
+      "source_reference": "PAGE_001 - Top-right panel",
+      "description": "Introduction to work-at-height safety rules with acknowledge button",
+      "implementation_required": true,
+      "render_as_ui": true,
+      "implementation_target": "unity_ui",
+      "related_element_ids": ["BUTTON_UNDERSTAND_001"],
+      "evidence_status": "explicit",
+      "notes": [
+        "Requires Canvas configuration inspection before implementing"
+      ]
+    },
+    {
+      "element_id": "BUTTON_UNDERSTAND_001",
+      "category": "UI_COMPONENT",
+      "name": "Understand Button",
+      "source_region_id": "REGION_TOP_UI",
+      "source_reference": "PAGE_001 - Top-right panel bottom",
+      "description": "Acknowledgment button after reading safety information",
+      "implementation_required": true,
+      "render_as_ui": true,
+      "implementation_target": "unity_ui",
+      "related_element_ids": ["DIALOGUE_PANEL_002"],
+      "evidence_status": "explicit",
+      "notes": [
+        "Post-click navigation destination unclear - requires clarification"
+      ]
+    },
+    {
+      "element_id": "NOTE_BEHAVIOR_003",
+      "category": "DEVELOPER_NOTE",
+      "name": "Dialog Behavior Description",
+      "source_region_id": "REGION_BOTTOM_NOTES",
+      "source_reference": "PAGE_001 - Bottom-left panel",
+      "description": "Specifies dialog box popup behavior and user interaction flow",
+      "implementation_required": true,
+      "render_as_ui": false,
+      "implementation_target": "unity_logic",
+      "related_element_ids": ["DIALOGUE_PANEL_001", "BUTTON_START_TRAINING_001"],
+      "evidence_status": "explicit",
+      "notes": [
+        "Defines scene entry behavior: dialog popup on load",
+        "Specifies interaction trigger for training start"
+      ]
+    },
+    {
+      "element_id": "NOTE_CONTENT_004",
+      "category": "DEVELOPER_NOTE",
+      "name": "Content Description",
+      "source_region_id": "REGION_BOTTOM_NOTES",
+      "source_reference": "PAGE_001 - Bottom-right panel",
+      "description": "Specifies required safety content that must be presented to user",
+      "implementation_required": true,
+      "render_as_ui": false,
+      "implementation_target": "unity_logic",
+      "related_element_ids": ["DIALOGUE_PANEL_002"],
+      "evidence_status": "explicit",
+      "notes": [
+        "Defines safety rule content requirement (2m height threshold)"
+      ]
+    },
+    {
+      "element_id": "VISUAL_ICON_LADDER_001",
+      "category": "ASSET_REFERENCE",
+      "name": "Ladder Worker Icon",
+      "source_region_id": "REGION_TOP_UI",
+      "source_reference": "PAGE_001 - Both dialog panels (ladder icon)",
+      "description": "Visual symbol of person on ladder indicating safety/climbing theme",
+      "implementation_required": true,
+      "render_as_ui": true,
+      "implementation_target": "unity_environment",
+      "related_element_ids": ["DIALOGUE_PANEL_001", "DIALOGUE_PANEL_002"],
+      "evidence_status": "explicit",
+      "notes": [
+        "Visual motif shared between both dialogs"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source_id": "DIALOGUE_PANEL_001",
+      "target_id": "BUTTON_START_TRAINING_001",
+      "relationship_type": "contains_component",
+      "evidence_status": "explicit"
+    },
+    {
+      "source_id": "DIALOGUE_PANEL_002",
+      "target_id": "BUTTON_UNDERSTAND_001",
+      "relationship_type": "contains_component",
+      "evidence_status": "explicit"
+    },
+    {
+      "source_id": "NOTE_BEHAVIOR_003",
+      "target_id": "DIALOGUE_PANEL_001",
+      "relationship_type": "specifies_behavior_for",
+      "evidence_status": "explicit"
+    },
+    {
+      "source_id": "NOTE_CONTENT_004",
+      "target_id": "DIALOGUE_PANEL_002",
+      "relationship_type": "specifies_content_for",
+      "evidence_status": "explicit"
+    }
+  ],
+  "implementation_plan": {
+    "unity_ui_element_ids": [
+      "DIALOGUE_PANEL_001",
+      "BUTTON_START_TRAINING_001",
+      "DIALOGUE_PANEL_002",
+      "BUTTON_UNDERSTAND_001"
+    ],
+    "unity_logic_element_ids": [
+      "NOTE_BEHAVIOR_003",
+      "NOTE_CONTENT_004"
+    ],
+    "unity_environment_element_ids": [
+      "VISUAL_ICON_LADDER_001"
+    ],
+    "character_animation_element_ids": [],
+    "asset_reference_element_ids": [
+      "VISUAL_ICON_LADDER_001"
+    ],
+    "reference_only_element_ids": [
+      "TITLE_SCENARIO_001",
+      "TITLE_WORKHEADER_001"
+    ],
+    "unresolved_element_ids": [],
+    "tasks": [
+      {
+        "task_id": "TASK_001_INSPECT_CANVAS",
+        "description": "Inspect existing Canvas configuration before implementing any UI",
+        "priority": 0,
+        "dependencies": []
+      },
+      {
+        "task_id": "TASK_002_CREATE_DIALOGUE_PANELS",
+        "description": "Create two dialog panel UI screens with proper layout structure",
+        "priority": 1,
+        "dependencies": ["TASK_001_INSPECT_CANVAS"]
+      },
+      {
+        "task_id": "TASK_003_IMPLEMENT_BEHAVIOR",
+        "description": "Implement scene entry behavior and button interaction logic",
+        "priority": 2,
+        "dependencies": ["TASK_002_CREATE_DIALOGUE_PANELS"]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "page_id": "PAGE_001",
+      "page_number": 1,
+      "cuts_detected": 4,
+      "frames": [
+        {
+          "cut_id": "CUT_001",
+          "reading_order": 1,
+          "source_region": {
+            "description": "Top-left panel - Training Start Dialog UI screen",
+            "region_classification": "UI_SCREEN"
+          },
+          "text_content": {
+            "heading": {
+              "text": null,
+              "status": "unknown"
+            },
+            "script": [],
+            "tips": [
+              {
+                "text": "Users will learn and experience the importance of following the SOP of working in high area and understand the consequences of failing to do so. Press the Start button to begin the training.",
+                "status": "explicit"
+              }
+            ],
+            "dialogue": [],
+            "actions": [],
+            "ui_labels": [
+              {
+                "text": "Start Training",
+                "element_id": "BUTTON_START_TRAINING_001",
+                "status": "explicit"
+              }
+            ]
+          },
+          "visual_analysis": {
+            "summary": "Training introduction dialog screen with call-to-action button and ladder worker icon",
+            "objects": [
+              {
+                "type": "rounded_rectangle_container",
+                "color": "orange",
+                "status": "explicit"
+              },
+              {
+                "type": "ladder_worker_icon",
+                "status": "inferred"
+              },
+              {
+                "type": "button",
+                "text": "Start Training",
+                "color": "dark brown with white text (inferred)",
+                "status": "explicit"
+              }
+            ],
+            "relationships": [
+              "Button at bottom of orange container (inferred from visual composition)",
+              "Icon in upper portion of container (inferred)"
+            ],
+            "layout": "Orange rounded rectangle with icon and text content, button anchored at bottom",
+            "changes_from_previous_cut": null
+          },
+          "ui_layout_specification": {
+            "reference_frame": {
+              "reference_frame_id": "PANEL_001",
+              "description": "Storyboard panel bounds (top-left dialog)",
+              "dimensions_px": null,
+              "status": "unknown"
+            },
+            "elements": [
+              {
+                "element_id": "DIALOGUE_PANEL_001_CONTAINER",
+                "element_type": "canvas_panel",
+                "source_label": "Main dialog container (orange rounded rectangle)",
+                "source_geometry": {
+                  "reference_frame": "PANEL_001",
+                  "coordinate_system": "top_left_origin",
+                  "unit": "pixels (source image only, not Unity units)",
+                  "bounding_box_px": {
+                    "x": null,
+                    "y": null,
+                    "width": null,
+                    "height": null
+                  },
+                  "normalized_bounds": {
+                    "x": null,
+                    "y": null,
+                    "width": null,
+                    "height": null
+                  },
+                  "measurement_status": "unknown",
+                  "evidence_status": "unknown",
+                  "source_reference": "PAGE_001/CUT_001",
+                  "reason_unmeasured": "Original image resolution not available for precise measurement"
+                },
+                "parent_relationship": {
+                  "parent_element_id": "PANEL_001",
+                  "relationship": "child_of",
+                  "status": "inferred"
+                },
+                "relative_position": {
+                  "region": "panel_bounds",
+                  "center_x_normalized": 0.5,
+                  "center_y_normalized": 0.5,
+                  "status": "inferred"
+                },
+                "relative_size": {
+                  "width_normalized": 1.0,
+                  "height_normalized": 1.0,
+                  "status": "inferred"
+                },
+                "alignment": "centered",
+                "spacing_and_relationships": [
+                  "Button anchored at bottom (inferred from visual composition)",
+                  "Icon and text content within container (inferred)"
+                ],
+                "layer_order": 0,
+                "overlap_or_occlusion": {
+                  "value": "no_overlap",
+                  "with_elements": [],
+                  "status": "explicit"
+                },
+                "unity_layout_guidance": {
+                  "anchor_min": null,
+                  "anchor_max": null,
+                  "pivot": null,
+                  "anchored_position": null,
+                  "width": null,
+                  "height": null,
+                  "local_scale": null,
+                  "rotation": null,
+                  "layout_group": null,
+                  "status": "unknown",
+                  "value_status": "unknown",
+                  "basis_or_missing_context": "Requires project Canvas configuration inspection before determining Unity RectTransform values"
+                },
+                "source_references": [
+                  "PAGE_001/CUT_001 - Orange container visual element"
+                ],
+                "notes": [
+                  "Source geometry measured in Stage A only - actual RectTransform values must be determined by Unity Worker after Canvas inspection (Stage B)",
+                  "Orange color scheme consistent with DENSO branding theme"
+                ]
+              },
+              {
+                "element_id": "BUTTON_START_TRAINING_001",
+                "element_type": "button",
+                "source_label": "Start Training button",
+                "source_geometry": {
+                  "reference_frame": "PANEL_001",
+                  "coordinate_system": "top_left_origin",
+                  "unit": "pixels (source image only, not Unity units)",
+                  "bounding_box_px": {
+                    "x": null,
+                    "y": null,
+                    "width": null,
+                    "height": null
+                  },
+                  "normalized_bounds": {
+                    "x": 0.25,
+                    "y": 0.85,
+                    "width": 0.5,
+                    "height": 0.1
+                  },
+                  "measurement_status": "approximate",
+                  "evidence_status": "explicit",
+                  "source_reference": "PAGE_001/CUT_001 - Bottom button visible",
+                  "reason_unmeasured": null
+                },
+                "parent_relationship": {
+                  "parent_element_id": "DIALOGUE_PANEL_001_CONTAINER",
+                  "relationship": "child_of",
+                  "status": "inferred"
+                },
+                "relative_position": {
+                  "region": "bottom_panel_center",
+                  "center_x_normalized": 0.5,
+                  "center_y_normalized": null,
+                  "status": "inferred"
+                },
+                "relative_size": {
+                  "width_normalized": 0.5,
+                  "height_normalized": 0.1,
+                  "status": "approximate"
+                },
+                "alignment": "center",
+                "spacing_and_relationships": [],
+                "layer_order": 1,
+                "overlap_or_occlusion": {
+                  "value": "no_overlap",
+                  "with_elements": [],
+                  "status": "explicit"
+                },
+                "unity_layout_guidance": {
+                  "anchor_min": null,
+                  "anchor_max": null,
+                  "pivot": null,
+                  "anchored_position": null,
+                  "width": null,
+                  "height": null,
+                  "local_scale": null,
+                  "rotation": null,
+                  "layout_group": "VerticalLayoutGroup recommended",
+                  "status": "inferred",
+                  "value_status": "inferred",
+                  "basis_or_missing_context": "Button at bottom of orange container - Unity values require Canvas configuration review"
+                },
+                "source_references": [
+                  "PAGE_001/CUT_001 - Bottom button text 'Start Training' visible"
+                ],
+                "notes": [
+                  "Dark brown background, white text (inferred from color contrast)",
+                  "Button text preserved verbatim as specified in storyboard"
+                ]
+              }
+            ],
+            "canvas_context": {
+              "render_mode": "unknown",
+              "reference_resolution": null,
+              "status": "unknown",
+              "notes": [
+                "REQUIRES Unity project Canvas inspection before implementation (Stage B)",
+                "Canvas Scaler settings not visible in storyboard"
+              ]
+            },
+            "issues": [
+              "Exact RectTransform values require Canvas configuration review before Stage B conversion",
+              "Button size and padding not specified - requires project conventions review",
+              "Interaction modality (gaze/controller/hand-tracking) not specified"
+            ]
+          },
+          "instructional_analysis": {
+            "learning_objective": {
+              "value": "Learn importance of following SOP for high area work and understand consequences of non-compliance",
+              "status": "inferred"
+            },
+            "key_message": {
+              "value": "Follow safety procedures to avoid consequences",
+              "status": "inferred"
+            },
+            "learner_action": {
+              "value": "Press Start button to begin training sequence",
+              "status": "explicit"
+            }
+          },
+          "vr_requirements": [
+            {
+              "requirement_id": "VR_REQ_001",
+              "category": "UI_SCREEN",
+              "description": "Training introduction dialog panel container",
+              "evidence_status": "explicit",
+              "source_reference": "PAGE_001/CUT_001"
+            },
+            {
+              "requirement_id": "VR_REQ_002",
+              "category": "UI_COMPONENT",
+              "description": "Start Training button with click interaction",
+              "evidence_status": "explicit",
+              "source_reference": "PAGE_001/CUT_001"
+            },
+            {
+              "requirement_id": "VR_REQ_003",
+              "category": "VISUAL_ASSET",
+              "description": "Ladder worker icon for safety visual motif",
+              "evidence_status": "explicit",
+              "source_reference": "PAGE_001/CUT_001"
+            }
+          ],
+          "unknowns": [
+            {
+              "item_id": "UNKNOWN_001",
+              "description": "Interaction modality for button not specified (gaze-based, controller ray, or hand tracking?)",
+              "impact": "HIGH - affects input system implementation",
+              "status": "unknown"
+            }
+          ],
+          "clarification_questions": []
+        },
+        {
+          "cut_id": "CUT_002",
+          "reading_order": 2,
+          "source_region": {
+            "description": "Top-right panel - Safety Information Dialog UI screen",
+            "region_classification": "UI_SCREEN"
+          },
+          "text_content": {
+            "heading": {
+              "text": null,
+              "status": "unknown"
+            },
+            "script": [],
+            "tips": [
+              {
+                "text": "DENSO's SOP indicates that working at a height of 2m or above is considered working in a high work area, therefore safety precautions must be taken.",
+                "status": "explicit"
+              }
+            ],
+            "dialogue": [],
+            "actions": [],
+            "ui_labels": [
+              {
+                "text": "Introduction",
+                "element_id": "DIALOGUE_PANEL_002_TITLE",
+                "status": "explicit"
+              },
+              {
+                "text": "understand",
+                "element_id": "BUTTON_UNDERSTAND_001",
+                "status": "explicit"
+              }
+            ]
+          },
+          "visual_analysis": {
+            "summary": "Safety information dialog screen with acknowledge button and ladder worker icon",
+            "objects": [
+              {
+                "type": "rounded_rectangle_container",
+                "color": "orange",
+                "status": "explicit"
+              },
+              {
+                "type": "ladder_worker_icon",
+                "status": "inferred"
+              },
+              {
+                "type": "button",
+                "text": "understand",
+                "color": "dark brown with white text (inferred)",
+                "status": "explicit"
+              },
+              {
+                "type": "title_text",
+                "text": "Introduction",
+                "color": "green (inferred from visual distinction)",
+                "status": "inferred"
+              }
+            ],
+            "relationships": [
+              "Title 'Introduction' in green text at top (inferred from color distinction)",
+              "Button anchored at bottom (inferred from visual composition)",
+              "Icon and safety text content within container (inferred)"
+            ],
+            "layout": "Orange rounded rectangle with green title, icon, safety text, and button at bottom. Identical layout structure to CUT_001 but different content.",
+            "changes_from_previous_cut": "Same visual structure as CUT_001; different text content and title color (green vs inferred orange)"
+          },
+          "ui_layout_specification": {
+            "reference_frame": {
+              "reference_frame_id": "PANEL_002",
+              "description": "Storyboard panel bounds (top-right dialog)",
+              "dimensions_px": null,
+              "status": "unknown"
+            },
+            "elements": [
+              {
+                "element_id": "DIALOGUE_PANEL_002_CONTAINER",
+                "element_type": "canvas_panel",
+                "source_label": "Main dialog container (orange rounded rectangle)",
+                "source_geometry": {
+                  "reference_frame": "PANEL_002",
+                  "coordinate_system": "top_left_origin",
+                  "unit": "pixels (source image only, not Unity units)",
+                  "bounding_box_px": {
+                    "x": null,
+                    "y": null,
+                    "width": null,
+                    "height": null
+                  },
+                  "normalized_bounds": {
+                    "x": null,
+                    "y": null,
+                    "width": null,
+                    "height": null
+                  },
+                  "measurement_status": "unknown",
+                  "evidence_status": "unknown",
+                  "source_reference": "PAGE_001/CUT_002",
+                  "reason_unmeasured": "Original image resolution not available for precise measurement"
+                },
+                "parent_relationship": {
+                  "parent_element_id": "PANEL_002",
+                  "relationship": "child_of",
+                  "status": "inferred"
+                },
+                "relative_position": {
+                  "region": "panel_bounds",
+                  "center_x_normalized": 0.5,
+                  "center_y_normalized": 0.5,
+                  "status": "inferred"
+                },
+                "relative_size": {
+                  "width_normalized": 1.0,
+                  "height_normalized": 1.0,
+                  "status": "inferred"
+                },
+                "alignment": "centered",
+                "spacing_and_relationships": [
+                  "Title at top (inferred from green text distinction)",
+                  "Button anchored at bottom (inferred)"
+                ],
+                "layer_order": 0,
+                "overlap_or_occlusion": {
+                  "value": "no_overlap",
+                  "with_elements": [],
+                  "status": "explicit"
+                },
+                "unity_layout_guidance": {
+                  "anchor_min": null,
+                  "anchor_max": null,
+                  "pivot": null,
+                  "anchored_position": null,
+                  "width": null,
+                  "height": null,
+                  "local_scale": null,
+                  "rotation": null,
+                  "layout_group": null,
+                  "status": "unknown",
+                  "value_status": "unknown",
+                  "basis_or_missing_context": "REQUIRES Unity project Canvas inspection before determining RectTransform values (Stage B)"
+                },
+                "source_references": [
+                  "PAGE_001/CUT_002 - Orange container visual element"
+                ],
+                "notes": [
+                  "Source geometry measured in Stage A only",
+                  "Title color appears green - requires asset verification",
+                  "Layout structure identical to CUT_001"
+                ]
+              },
+              {
+                "element_id": "DIALOGUE_PANEL_002_TITLE",
+                "element_type": "text",
+                "source_label": "Introduction title",
+                "source_geometry": {
+                  "reference_frame": "PANEL_002",
+                  "coordinate_system": "top_left_origin",
+                  "unit": "pixels (source image only, not Unity units)",
+                  "bounding_box_px": {
+                    "x": null,
+                    "y": null,
+                    "width": null,
+                    "height": null
+                  },
+                  "normalized_bounds": {
+                    "x": 0.25,
+                    "y": 0.1,
+                    "width": 0.5,
+                    "height": 0.1
+                  },
+                  "measurement_status": "approximate",
+                  "evidence_status": "explicit",
+                  "source_reference": "PAGE_001/CUT_002 - Green 'Introduction' text visible",
+                  "reason_unmeasured": null
+                },
+                "parent_relationship": {
+                  "parent_element_id": "DIALOGUE_PANEL_002_CONTAINER",
+                  "relationship": "child_of",
+                  "status": "inferred"
+                },
+                "relative_position": {
+                  "region": "top_panel_center",
+                  "center_x_normalized": 0.5,
+                  "center_y_normalized": null,
+                  "status": "inferred"
+                },
+                "relative_size": {
+                  "width_normalized": 0.5,
+                  "height_normalized": 0.1,
+                  "status": "approximate"
+                },
+                "alignment": "center",
+                "spacing_and_relationships": [],
+                "layer_order": 0,
+                "overlap_or_occlusion": {
+                  "value": "no_overlap",
+                  "with_elements": [],
+                  "status": "explicit"
+                },
+                "unity_layout_guidance": {
+                  "anchor_min": null,
+                  "anchor_max": null,
+                  "pivot": null,
+                  "anchored_position": null,
+                  "width": null,
+                  "height": null,
+                  "local_scale": null,
+                  "rotation": null,
+                  "layout_group": null,
+                  "status": "inferred",
+                  "value_status": "inferred",
+                  "basis_or_missing_context": "Title in green color distinct from body text"
+                },
+                "source_references": [
+                  "PAGE_001/CUT_002 - Top green text 'Introduction' visible"
+                ],
+                "notes": [
+                  "Color status: inferred from storyboard appearance",
+                  "Text preserved verbatim as specified in storyboard"
+                ]
+              },
+              {
+                "element_id": "BUTTON_UNDERSTAND_001",
+                "element_type": "button",
+                "source_label": "Understand button",
+                "source_geometry": {
+                  "reference_frame": "PANEL_002",
+                  "coordinate_system": "top_left_origin",
+                  "unit": "pixels (source image only, not Unity units)",
+                  "bounding_box_px": {
+                    "x": null,
+                    "y": null,
+                    "width": null,
+                    "height": null
+                  },
+                  "normalized_bounds": {
+                    "x": 0.25,
+                    "y": 0.85,
+                    "width": 0.5,
+                    "height": 0.1
+                  },
+                  "measurement_status": "approximate",
+                  "evidence_status": "explicit",
+                  "source_reference": "PAGE_001/CUT_002 - Bottom button visible",
+                  "reason_unmeasured": null
+                },
+                "parent_relationship": {
+                  "parent_element_id": "DIALOGUE_PANEL_002_CONTAINER",
+                  "relationship": "child_of",
+                  "status": "inferred"
+                },
+                "relative_position": {
+                  "region": "bottom_panel_center",
+                  "center_x_normalized": 0.5,
+                  "center_y_normalized": null,
+                  "status": "inferred"
+                },
+                "relative_size": {
+                  "width_normalized": 0.5,
+                  "height_normalized": 0.1,
+                  "status": "approximate"
+                },
+                "alignment": "center",
+                "spacing_and_relationships": [],
+                "layer_order": 1,
+                "overlap_or_occlusion": {
+                  "value": "no_overlap",
+                  "with_elements": [],
+                  "status": "explicit"
+                },
+                "unity_layout_guidance": {
+                  "anchor_min": null,
+                  "anchor_max": null,
+                  "pivot": null,
+                  "anchored_position": null,
+                  "width": null,
+                  "height": null,
+                  "local_scale": null,
+                  "rotation": null,
+                  "layout_group": "VerticalLayoutGroup recommended",
+                  "status": "inferred",
+                  "value_status": "inferred",
+                  "basis_or_missing_context": "Button at bottom of orange container - Unity values require Canvas configuration review"
+                },
+                "source_references": [
+                  "PAGE_001/CUT_002 - Bottom button text 'understand' visible (lowercase)"
+                ],
+                "notes": [
+                  "Text preserved lowercase: 'understand' as in storyboard",
+                  "Dark brown background, white text (inferred from color contrast)",
+                  "Button position and size visually consistent with CUT_001"
+                ]
+              }
+            ],
+            "canvas_context": {
+              "render_mode": "unknown",
+              "reference_resolution": null,
+              "status": "unknown",
+              "notes": [
+                "REQUIRES Unity project Canvas inspection before implementation (Stage B)",
+                "Canvas Scaler settings not visible in storyboard",
+                "Layout identical to CUT_001 but different content"
+              ]
+            },
+            "issues": [
+              "Exact RectTransform values require Canvas configuration review before Stage B conversion",
+              "Button size and padding not specified - requires project conventions review",
+              "Post-understand navigation destination unclear - HIGH PRIORITY CLARIFICATION REQUIRED",
+              "Title color green - asset verification needed"
+            ]
+          },
+          "instructional_analysis": {
+            "learning_objective": {
+              "value": "Understand DENSO safety SOP for work-at-height (2m height threshold requirement)",
+              "status": "inferred"
+            },
+            "key_message": {
+              "value": "Work at 2m or above requires safety precautions per DENSO SOP",
+              "status": "explicit"
+            },
+            "learner_action": {
+              "value": "Read safety information and acknowledge with 'understand' button (case preserved)",
+              "status": "inferred"
+            }
+          },
+          "vr_requirements": [
+            {
+              "requirement_id": "VR_REQ_004",
+              "category": "UI_SCREEN",
+              "description": "Safety information dialog panel with green 'Introduction' title",
+              "evidence_status": "explicit",
+              "source_reference": "PAGE_001/CUT_002"
+            },
+            {
+              "requirement_id": "VR_REQ_005",
+              "category": "UI_COMPONENT",
+              "description": "Understand acknowledgment button (lowercase preserved)",
+              "evidence_status": "explicit",
+              "source_reference": "PAGE_001/CUT_002"
+            },
+            {
+              "requirement_id": "VR_REQ_006",
+              "category": "CONTENT",
+              "description": "Safety rule content: 2m height threshold defines work-at-height requiring safety measures",
+              "evidence_status": "explicit",
+              "source_reference": "PAGE_001/CUT_002"
+            }
+          ],
+          "unknowns": [
+            {
+              "item_id": "UNKNOWN_002",
+              "description": "Navigation flow after 'understand' button click - destination screen/scene unclear",
+              "impact": "HIGH - affects navigation logic implementation",
+              "status": "unknown"
+            }
+          ],
+          "clarification_questions": [
+            {
+              "question_id": "Q_001",
+              "text": "After user clicks 'understand', what should happen next?",
+              "options": [
+                "Continue to next dialog panel in sequence",
+                "Transition to 3D training environment",
+                "End this scenario and show completion screen",
+                "Other (please specify): _______"
+              ],
+              "priority": "HIGH"
+            }
+          ]
+        },
+        {
+          "cut_id": "CUT_003",
+          "reading_order": 3,
+          "source_region": {
+            "description": "Bottom-left panel - Developer note: dialog behavior description",
+            "region_classification": "DEVELOPER_NOTE"
+          },
+          "text_content": {
+            "heading": {
+              "text": null,
+              "status": "unknown"
+            },
+            "script": [],
+            "tips": [],
+            "dialogue": [],
+            "actions": [],
+            "ui_labels": []
+          },
+          "visual_analysis": {
+            "summary": "Developer note describing expected user flow and dialog popup behavior",
+            "objects": [
+              {
+                "type": "text_block",
+                "content": "Behavioral instruction for application flow",
+                "status": "explicit"
+              }
+            ],
+            "relationships": [],
+            "layout": "Text annotation explaining user interaction sequence (not rendered as Unity UI)",
+            "changes_from_previous_cut": "Transition from UI screen designs to implementation guidance notes"
+          },
+          "ui_layout_specification": {
+            "reference_frame": {
+              "reference_frame_id": "DEVELOPER_NOTE_PANEL_003",
+              "description": "Storyboard panel bounds (developer note - not Unity UI)",
+              "dimensions_px": null,
+              "status": "unknown"
+            },
+            "elements": [],
+            "canvas_context": {
+              "render_mode": null,
+              "reference_resolution": null,
+              "status": "not_applicable",
+              "notes": [
+                "Developer note - NOT rendered as Unity UI (Stage A classification: DEVELOPER_NOTE)",
+                "Specifies logic behavior only"
+              ]
+            },
+            "issues": []
+          },
+          "instructional_analysis": {
+            "learning_objective": {
+              "value": null,
+              "status": "not_applicable"
+            },
+            "key_message": {
+              "value": null,
+              "status": "not_applicable"
+            },
+            "learner_action": {
+              "value": null,
+              "status": "not_applicable"
+            }
+          },
+          "vr_requirements": [
+            {
+              "requirement_id": "VR_REQ_007",
+              "category": "LOGIC_BEHAVIOR",
+              "description": "Scene entry behavior: dialog box popup on load - DIALOGUE_PANEL_001 appears first",
+              "evidence_status": "explicit",
+              "source_reference": "PAGE_001/CUT_003"
+            },
+            {
+              "requirement_id": "VR_REQ_008",
+              "category": "LOGIC_BEHAVIOR",
+              "description": "Training begins when user clicks Start Training button - state transition triggered",
+              "evidence_status": "explicit",
+              "source_reference": "PAGE_001/CUT_003"
+            }
+          ],
+          "unknowns": [],
+          "clarification_questions": []
+        },
+        {
+          "cut_id": "CUT_004",
+          "reading_order": 4,
+          "source_region": {
+            "description": "Bottom-right panel - Developer note: content description",
+            "region_classification": "DEVELOPER_NOTE"
+          },
+          "text_content": {
+            "heading": {
+              "text": null,
+              "status": "unknown"
+            },
+            "script": [],
+            "tips": [],
+            "dialogue": [],
+            "actions": [],
+            "ui_labels": []
+          },
+          "visual_analysis": {
+            "summary": "Developer note describing required safety content specification",
+            "objects": [
+              {
+                "type": "text_block",
+                "content": "Content specification for training material requirements",
+                "status": "explicit"
+              }
+            ],
+            "relationships": [],
+            "layout": "Text annotation specifying content requirements (not rendered as Unity UI)",
+            "changes_from_previous_cut": null
+          },
+          "ui_layout_specification": {
+            "reference_frame": {
+              "reference_frame_id": "DEVELOPER_NOTE_PANEL_004",
+              "description": "Storyboard panel bounds (developer note - not Unity UI)",
+              "dimensions_px": null,
+              "status": "unknown"
+            },
+            "elements": [],
+            "canvas_context": {
+              "render_mode": null,
+              "reference_resolution": null,
+              "status": "not_applicable",
+              "notes": [
+                "Developer note - NOT rendered as Unity UI (Stage A classification: DEVELOPER_NOTE)",
+                "Specifies content requirements only"
+              ]
+            },
+            "issues": []
+          },
+          "instructional_analysis": {
+            "learning_objective": {
+              "value": null,
+              "status": "not_applicable"
+            },
+            "key_message": {
+              "value": null,
+              "status": "not_applicable"
+            },
+            "learner_action": {
+              "value": null,
+              "status": "not_applicable"
+            }
+          },
+          "vr_requirements": [
+            {
+              "requirement_id": "VR_REQ_009",
+              "category": "CONTENT",
+              "description": "Safety controls briefing content required before work-at-height start - must be presented to user",
+              "evidence_status": "explicit",
+              "source_reference": "PAGE_001/CUT_004"
+            },
+            {
+              "requirement_id": "VR_REQ_010",
+              "category": "CONTENT_DETAIL",
+              "description": "Example content specification: work at >2m is considered work-at-height threshold definition",
+              "evidence_status": "explicit",
+              "source_reference": "PAGE_001/CUT_004"
+            }
+          ],
+          "unknowns": [],
+          "clarification_questions": []
+        }
+      ]
+    }
+  ],
+  "global_notes": [
+    {
+      "note_id": "GLOBAL_NOTE_001",
+      "category": "BRANDING",
+      "content": "DENSO safety training template - orange color scheme and visual motif consistent across panels",
+      "status": "explicit"
+    },
+    {
+      "note_id": "GLOBAL_NOTE_002",
+      "category": "VISUAL_MOTIF",
+      "content": "Ladder worker icon appears in both dialog screens as safety symbol - shared asset requirement",
+      "status": "explicit"
+    }
+  ],
+  "validation": {
+    "all_supplied_pages_accounted_for": true,
+    "all_detected_cuts_accounted_for": true,
+    "text_review_completed": true,
+    "visual_review_completed": true,
+    "json_valid": true,
+    "issues": [
+      {
+        "issue_id": "ISSUE_001",
+        "category": "CLARIFICATION_REQUIRED",
+        "description": "Navigation flow after 'understand' button click - destination screen/scene unclear",
+        "affected_elements": ["BUTTON_UNDERSTAND_001"],
+        "priority": "HIGH",
+        "status": "BLOCKING"
+      },
+      {
+        "issue_id": "ISSUE_002",
+        "category": "MISSING_CONTEXT",
+        "description": "Interaction modality (gaze/controller/hand-tracking) not specified for buttons",
+        "affected_elements": ["BUTTON_START_TRAINING_001", "BUTTON_UNDERSTAND_001"],
+        "priority": "HIGH",
+        "status": "OPEN"
+      },
+      {
+        "issue_id": "ISSUE_003",
+        "category": "MISSING_CONTEXT",
+        "description": "Unity Canvas configuration requires project inspection for exact RectTransform values (Stage B required before implementation)",
+        "affected_elements": ["DIALOGUE_PANEL_001_CONTAINER", "DIALOGUE_PANEL_002_CONTAINER"],
+        "priority": "MEDIUM",
+        "status": "STAGE_B_REQUIRED"
+      },
+      {
+        "issue_id": "ISSUE_004",
+        "category": "CLARIFICATION_REQUIRED",
+        "description": "Total storyboard page count unknown - may have more scenarios beyond PAGE_001",
+        "affected_elements": [],
+        "priority": "LOW",
+        "status": "OPEN"
+      },
+      {
+        "issue_id": "ISSUE_005",
+        "category": "CLARIFICATION_REQUIRED",
+        "description": "Title color green for DIALOGUE_PANEL_002_TITLE requires asset verification",
+        "affected_elements": ["DIALOGUE_PANEL_002_TITLE"],
+        "priority": "MEDIUM",
+        "status": "OPEN"
+      }
+    ]
+  }
+}
+🚀 Unity MCP Execution Prompt for Downstream Agent
+🔍 Required First Step: Inspect Existing Canvas Configuration
+BEFORE implementing any UI elements, the Unity Worker MUST inspect the existing project:
+Stage B Precondition Checklist ⚠️
+ACTION REQUIRED: Inspect existing Canvas configuration in Unity project
+
+Investigation Points:
+1. [ ] Check existing Canvas render mode (Screen Space - Overlay/Camera/World Space)
+2. [ ] Identify Canvas Scaler settings (Scale With Screen Size/Constant Pixel Size/etc.)
+3. [ ] Note reference resolution dimensions
+4. [ ] Examine parent GameObject hierarchy for new UI panels
+5. [ ] Review existing layout components and project conventions
+6. [ ] Check for shared/dialog systems that could be reused
+7. [ ] Verify target display aspect ratio requirements
+📋 Implementation Chunk Definition
+CHUNK_01 - Shared Training Dialog UI Foundation
+Objective
+Create shared dialog panel UI system with proper layout structure based on storyboard specifications, after Canvas configuration inspection (Stage B).
+Source References
+- PAGE001 / CUT001 (Training Start Dialog)
+- PAGE001 / CUT002 (Safety Information Dialog)
+Inputs
+- Storyboard analysis JSON above (Stage A measurements only)
+- Existing Canvas configuration inspection results
+- Project layout conventions review
+Dependencies
+None (foundational chunk - but Canvas inspection must complete first)
+Scope
+In Scope
+- ✅ Canvas configuration inspection and documentation
+- ✅ Two dialog panel UI screens with proper hierarchy
+- ✅ Button components with preserved text labels ("Start Training", "understand")
+- ✅ Visual icon asset integration (ladder worker motif)
+- ✅ Scene entry behavior specification
+Out of Scope
+- ❌ Exact RectTransform values until Canvas inspection completes (Stage B)
+- ❌ Navigation logic after "understand" button (requires clarification Q_001)
+- ❌ Interaction modality implementation (requires clarification on gaze/controller/hand-tracking)
+- ❌ Additional storyboard pages beyond PAGE_001
+Tasks
+1. Canvas Inspection - Document existing Canvas configuration before any changes
+2. Dialog Panel Creation - Implement two dialog panels following Stage A measurements only as reference
+3. Asset Verification - Verify or acquire ladder worker icon asset for DENSO branding theme
+4. Behavior Specification - Define scene entry popup behavior logic
+Expected Outputs
+- Canvas configuration documentation
+- Two GameObject hierarchy structures for DIALOGUE_PANEL001 and DIALOGUE_PANEL002
+- Button component configurations with preserved text labels
+- Asset reference integration plan
+- Scene entry behavior specification document
+Acceptance Criteria
+- Canvas render mode and Scaler settings documented
+- Both dialog panel GameObjects created in scene hierarchy
+- All button text preserved verbatim ("Start Training", "understand")
+- Ladder worker icon asset referenced in both dialogs
+- Source measurements (Stage A) compared with initial layout proposals
+Verification
+Read-Back Requirements
+1. Inspect Hierarchy - Verify both dialog panels exist under correct parent
+2. Document RectTransform Values - After creation, read actual Anchor Min/Max, Pivot positions, Anchored Position, Width/Height values
+3. Compare with Source - Match Unity RectTransform values against Stage A source measurements (normalized bounds)
+4. Visual Verification - Capture Game View screenshot when available to verify clipping, overlap, alignment
+5. Document Mismatches - Report any deviations between storyboard layout and actual implementation
+Canvas Configuration Review Checklist
+- Render mode documented: unknown → confirmed after inspection
+- Reference resolution documented: null → confirmed value
+- Parent hierarchy mapped to existing conventions
+- Layout group recommendations validated against project patterns
+Stop Condition
+STOP after Task 1 (Canvas Inspection) or when HIGH priority clarifications required. Do NOT proceed to UI implementation until:
+- ✅ Canvas configuration inspection complete
+- ✅ Interaction modality confirmed
+- ✅ Post-understand navigation destination specified
+- ✅ Green title color asset verified
+Open Questions Awaiting User Input
+Q_001: Navigation Flow After "Understand" Button (HIGH PRIORITY)
+Question: After user clicks "understand", what should happen next?
+Options:
+- Continue to next dialog panel in sequence
+- Transition to 3D training environment  
+- End this scenario and show completion screen
+- Other (please specify): _______
+Q_002: Button Interaction Modality (HIGH PRIORITY)
+Question: Which input method should buttons use?
+Options:
+- Gaze-based (head tracking)
+- Controller ray interaction
+- Hand tracking (pinch/gesture)
+- Default project convention for AIVR training UIs
+Q_003: Scene Configuration (MEDIUM PRIORITY)
+Question: Should this be a new scene or part of existing training?
+Options:
+- New scene: Scenes/Scenario1_WorkAtHeight.unity
+- Existing scene: _______ (please specify path)
+Q_004: DENSO Asset Verification (MEDIUM PRIORITY)
+Question: Green title color asset - use existing or create new?
+Options:
+- Use existing project green text material/material
+- Create new green text styling
+- Verify exact hex color code needed
+📊 Evidence Summary
+Item	Status	Notes
+Page Coverage	✅ PASS	1/1 page accounted for
+CUT Analysis	✅ PASS	4/4 CUTs analyzed with Stage A measurements
+Text Extraction	✅ PASS	All text transcribed verbatim, preserved case
+UI Layout (Stage A)	⚠️ INCOMPLETE	Visual layout captured, exact values require Canvas inspection (Stage B)
+VR Requirements	✅ COMPLETE	10 requirements identified with evidence labels
+Source/Unity Separation	✅ CORRECT	All measurements marked as "source image only"
+Open Questions	⚠️ PENDING	4 clarification questions awaiting user input
+🛑 Critical Notes for Unity Worker
+Stage B Mandatory Precondition
+DO NOT proceed with UI implementation until Canvas configuration has been inspected. Source measurements from Stage A are visual only, not Unity units. All RectTransform values must be determined after inspecting:
+- Canvas render mode
+- Canvas Scaler settings
+- Reference resolution
+- Parent hierarchy
+- Existing layout conventions
+Clarification Blocking Points
+The following HIGH priority questions BLOCK implementation:
+1. Post-"understand" navigation destination
+2. Button interaction modality
+Recommendation: Pause at Stage A validation, present these questions to user, await responses before proceeding to Stage B (Unity conversion).
+Analysis Complete 🎬  
+Next Action: Await Canvas inspection results and clarification on open questions before implementing UI elements.

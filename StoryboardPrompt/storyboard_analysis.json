@@ -1,0 +1,513 @@
+﻿{
+    "storyboard_id":  "SB001",
+    "frames":  [
+                   {
+                       "frame_id":  "F01",
+                       "source":  {
+                                      "page":  1,
+                                      "panel":  1
+                                  },
+                       "visual_summary":  "Title screen for the Electrical Safety Training VR module.",
+                       "objects":  [
+                                       {
+                                           "id":  "obj_01",
+                                           "type":  "text",
+                                           "name":  "Title Text",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "center",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       },
+                                       {
+                                           "id":  "obj_02",
+                                           "type":  "button",
+                                           "name":  "SKIP",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "bottom-left",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       },
+                                       {
+                                           "id":  "obj_03",
+                                           "type":  "button",
+                                           "name":  "NEXT",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "bottom-right",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       }
+                                   ],
+                       "actions":  [
+                                       {
+                                           "actor":  "user",
+                                           "action":  "click",
+                                           "target":  "NEXT",
+                                           "certainty":  "explicit"
+                                       },
+                                       {
+                                           "actor":  "user",
+                                           "action":  "click",
+                                           "target":  "SKIP",
+                                           "certainty":  "explicit"
+                                       }
+                                   ],
+                       "environment":  "Plain background",
+                       "visible_text":  [
+                                            "Electrical Safety Training",
+                                            "SKIP",
+                                            "NEXT"
+                                        ],
+                       "unknowns":  [
+                                        "Color of buttons and text",
+                                        "Font style",
+                                        "3D environment details"
+                                    ]
+                   },
+                   {
+                       "frame_id":  "F02",
+                       "source":  {
+                                      "page":  1,
+                                      "panel":  2
+                                  },
+                       "visual_summary":  "Lesson start screen.",
+                       "objects":  [
+                                       {
+                                           "id":  "obj_04",
+                                           "type":  "text",
+                                           "name":  "Lesson Header",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "top-left",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       },
+                                       {
+                                           "id":  "obj_05",
+                                           "type":  "button",
+                                           "name":  "START LESSON",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "bottom-right",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       }
+                                   ],
+                       "actions":  [
+                                       {
+                                           "actor":  "user",
+                                           "action":  "click",
+                                           "target":  "START LESSON",
+                                           "certainty":  "explicit"
+                                       }
+                                   ],
+                       "environment":  "Plain background",
+                       "visible_text":  [
+                                            "Lesson",
+                                            "START LESSON"
+                                        ],
+                       "unknowns":  [
+                                        "Color of buttons and text",
+                                        "Font style"
+                                    ]
+                   },
+                   {
+                       "frame_id":  "F03",
+                       "source":  {
+                                      "page":  1,
+                                      "panel":  3
+                                  },
+                       "visual_summary":  "Lesson 1: Illustration of a plug being inserted into an outlet.",
+                       "objects":  [
+                                       {
+                                           "id":  "obj_06",
+                                           "type":  "text",
+                                           "name":  "Lesson Number",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "top-left",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       },
+                                       {
+                                           "id":  "obj_07",
+                                           "type":  "illustration",
+                                           "name":  "Plug and Socket",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "center",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       },
+                                       {
+                                           "id":  "obj_08",
+                                           "type":  "button",
+                                           "name":  "UNDERSTAND",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "bottom-right",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       }
+                                   ],
+                       "actions":  [
+                                       {
+                                           "actor":  "user",
+                                           "action":  "click",
+                                           "target":  "UNDERSTAND",
+                                           "certainty":  "explicit"
+                                       }
+                                   ],
+                       "environment":  "Plain background",
+                       "visible_text":  [
+                                            "Lesson 1",
+                                            "UNDERSTAND"
+                                        ],
+                       "unknowns":  [
+                                        "Color of plug and socket",
+                                        "3D model details",
+                                        "Color of button"
+                                    ]
+                   },
+                   {
+                       "frame_id":  "F04",
+                       "source":  {
+                                      "page":  1,
+                                      "panel":  4
+                                  },
+                       "visual_summary":  "Lesson 2: Illustration of an overloaded electrical socket.",
+                       "objects":  [
+                                       {
+                                           "id":  "obj_09",
+                                           "type":  "text",
+                                           "name":  "Lesson Number",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "top-left",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       },
+                                       {
+                                           "id":  "obj_10",
+                                           "type":  "illustration",
+                                           "name":  "Overloaded Socket",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "center",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       },
+                                       {
+                                           "id":  "obj_11",
+                                           "type":  "button",
+                                           "name":  "UNDERSTAND",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "bottom-right",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       }
+                                   ],
+                       "actions":  [
+                                       {
+                                           "actor":  "user",
+                                           "action":  "click",
+                                           "target":  "UNDERSTAND",
+                                           "certainty":  "explicit"
+                                       }
+                                   ],
+                       "environment":  "Plain background",
+                       "visible_text":  [
+                                            "Lesson 2",
+                                            "UNDERSTAND"
+                                        ],
+                       "unknowns":  [
+                                        "Color of plugs and wires",
+                                        "3D model details",
+                                        "Color of button"
+                                    ]
+                   },
+                   {
+                       "frame_id":  "F05",
+                       "source":  {
+                                      "page":  1,
+                                      "panel":  5
+                                  },
+                       "visual_summary":  "Lesson 3: Illustration of a damaged socket with an arrow.",
+                       "objects":  [
+                                       {
+                                           "id":  "obj_12",
+                                           "type":  "text",
+                                           "name":  "Lesson Number",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "top-left",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       },
+                                       {
+                                           "id":  "obj_13",
+                                           "type":  "illustration",
+                                           "name":  "Damaged Socket",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "center",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       },
+                                       {
+                                           "id":  "obj_14",
+                                           "type":  "button",
+                                           "name":  "UNDERSTAND",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "bottom-right",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       }
+                                   ],
+                       "actions":  [
+                                       {
+                                           "actor":  "user",
+                                           "action":  "click",
+                                           "target":  "UNDERSTAND",
+                                           "certainty":  "explicit"
+                                       }
+                                   ],
+                       "environment":  "Plain background",
+                       "visible_text":  [
+                                            "Lesson 3",
+                                            "UNDERSTAND"
+                                        ],
+                       "unknowns":  [
+                                        "Color of damaged socket",
+                                        "3D model details",
+                                        "Color of button"
+                                    ]
+                   },
+                   {
+                       "frame_id":  "F06",
+                       "source":  {
+                                      "page":  1,
+                                      "panel":  6
+                                  },
+                       "visual_summary":  "Lesson 4: Illustration of a junction box with dust.",
+                       "objects":  [
+                                       {
+                                           "id":  "obj_15",
+                                           "type":  "text",
+                                           "name":  "Lesson Number",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "top-left",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       },
+                                       {
+                                           "id":  "obj_16",
+                                           "type":  "illustration",
+                                           "name":  "Junction Box",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "center",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       },
+                                       {
+                                           "id":  "obj_17",
+                                           "type":  "button",
+                                           "name":  "UNDERSTAND",
+                                           "properties":  {
+                                                              "color":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        },
+                                                              "position":  {
+                                                                               "value":  "bottom-right",
+                                                                               "certainty":  "inferred"
+                                                                           },
+                                                              "scale":  {
+                                                                            "value":  null,
+                                                                            "certainty":  "unknown"
+                                                                        }
+                                                          }
+                                       }
+                                   ],
+                       "actions":  [
+                                       {
+                                           "actor":  "user",
+                                           "action":  "click",
+                                           "target":  "UNDERSTAND",
+                                           "certainty":  "explicit"
+                                       }
+                                   ],
+                       "environment":  "Plain background",
+                       "visible_text":  [
+                                            "Lesson 4",
+                                            "UNDERSTAND"
+                                        ],
+                       "unknowns":  [
+                                        "Color of junction box and dust",
+                                        "3D model details",
+                                        "Color of button"
+                                    ]
+                   }
+               ],
+    "global_notes":  [
+                         "The storyboard is for a VR training module titled \u0027Electrical Safety Training\u0027.",
+                         "The flow consists of a title screen, a lesson start screen, and four individual lesson panels.",
+                         "Each lesson panel follows a pattern: Lesson number, illustration, and an \u0027UNDERSTAND\u0027 button to proceed."
+                     ],
+    "questions_for_user":  [
+                               "What is the desired visual art style for the 3D assets (e.g., photorealistic, stylized, low-poly)?",
+                               "What are the specific color schemes for the UI elements (buttons, text, backgrounds)?",
+                               "Should the background be a static menu or a 3D environment?",
+                               "Are there specific voice-over requirements for the dialogue provided in the script?"
+                           ]
+}

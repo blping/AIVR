@@ -1,0 +1,273 @@
+{
+  "storyboard_id": "ELECTRICAL_SAFETY_TRAINING",
+  "document": {
+    "project_title": "Electrical Safety Training VR",
+    "page_count_declared": 10,
+    "pages_supplied": [1],
+    "pages_processed": [1]
+  },
+  "pages": [
+    {
+      "page_id": "PAGE_001",
+      "page_number": 1,
+      "cuts_detected": 6,
+      "frames": [
+        {
+          "cut_id": "CUT_001",
+          "reading_order": 1,
+          "source_region": { "description": "Top-left panel" },
+          "text_content": {
+            "heading": { "text": null, "status": "unknown" },
+            "script": [
+              { "text": "Welcome to the Electrical Safety Training. This training dedicated to such important topic as maintaining safety at the workplace. Helping employee eliminate hazardous conditions and avoiding them.", "status": "explicit" }
+            ],
+            "tips": [],
+            "dialogue": [],
+            "actions": [
+              { "text": "Click \"NEXT\" to proceed to a next step.", "status": "explicit" },
+              { "text": "Click \"SKIP\" to proceed to next module.", "status": "explicit" }
+            ],
+            "ui_labels": [
+              { "text": "SKIP", "status": "explicit" },
+              { "text": "NEXT", "status": "explicit" }
+            ]
+          },
+          "visual_analysis": {
+            "summary": "UI mock-up with a title and two buttons.",
+            "objects": ["Title text 'Electrical Safety Training'", "Two buttons labeled 'SKIP' and 'NEXT'"],
+            "relationships": ["Buttons placed horizontally at the bottom right"],
+            "layout": "Centered title with action buttons below.",
+            "changes_from_previous_cut": null
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Introduce the training module and its purpose.", "status": "inferred" },
+            "key_message": { "value": "Maintaining safety at the workplace.", "status": "explicit" },
+            "learner_action": { "value": "Read the welcome text and choose to proceed or skip.", "status": "inferred" }
+          },
+          "vr_requirements": [
+            { "requirement": "Display welcome screen with title text.", "status": "explicit", "source": "PAGE_001/CUT_001" },
+            { "requirement": "Provide a 'NEXT' button to proceed.", "status": "explicit", "source": "PAGE_001/CUT_001" },
+            { "requirement": "Provide a 'SKIP' button to bypass module.", "status": "explicit", "source": "PAGE_001/CUT_001" }
+          ],
+          "unknowns": ["Input method for buttons (gaze, controller, hand-tracked)."],
+          "clarification_questions": ["What VR interaction method should be used for UI buttons?"]
+        },
+        {
+          "cut_id": "CUT_002",
+          "reading_order": 2,
+          "source_region": { "description": "Top-center panel" },
+          "text_content": {
+            "heading": { "text": null, "status": "unknown" },
+            "script": [
+              { "text": "Before we get into the practical sessions, let's learn some electrical safety lessons.", "status": "explicit" }
+            ],
+            "tips": [],
+            "dialogue": [],
+            "actions": [
+              { "text": "Click \"START LESSON\" to proceed to a next step.", "status": "explicit" }
+            ],
+            "ui_labels": [
+              { "text": "START LESSON", "status": "explicit" }
+            ]
+          },
+          "visual_analysis": {
+            "summary": "UI mock-up with a 'Lesson' title and a single button.",
+            "objects": ["Title text 'Lesson'", "Button labeled 'START LESSON'"],
+            "relationships": ["Button placed below the text"],
+            "layout": "Text block with a button beneath.",
+            "changes_from_previous_cut": "Removed 'SKIP' button, changed text, changed button label to 'START LESSON'."
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Transition from introduction to lesson content.", "status": "inferred" },
+            "key_message": { "value": "Prepare for practical electrical safety lessons.", "status": "explicit" },
+            "learner_action": { "value": "Click 'START LESSON' to begin.", "status": "explicit" }
+          },
+          "vr_requirements": [
+            { "requirement": "Display lesson introduction text.", "status": "explicit", "source": "PAGE_001/CUT_002" },
+            { "requirement": "Provide a 'START LESSON' button.", "status": "explicit", "source": "PAGE_001/CUT_002" }
+          ],
+          "unknowns": [],
+          "clarification_questions": []
+        },
+        {
+          "cut_id": "CUT_003",
+          "reading_order": 3,
+          "source_region": { "description": "Top-right panel" },
+          "text_content": {
+            "heading": { "text": null, "status": "unknown" },
+            "script": [
+              { "text": "Tip #1: Make sure electrical plugs fit snugly into outlets", "status": "explicit" }
+            ],
+            "tips": [],
+            "dialogue": [
+              { "text": "Loose-fitting plugs can cause overheating and fires. A loose connection cannot carry much current without getting hot.", "status": "explicit" }
+            ],
+            "actions": [
+              { "text": "Click \"UNDERSTAND\" to proceed to a next step.", "status": "explicit" }
+            ],
+            "ui_labels": [
+              { "text": "UNDERSTAND", "status": "explicit" }
+            ]
+          },
+          "visual_analysis": {
+            "summary": "Illustration of a plug and socket.",
+            "objects": ["Title text 'Lesson'", "Plug entering a socket", "Button labeled 'UNDERSTAND'"],
+            "relationships": ["Plug is visually aligned with the socket"],
+            "layout": "Illustration centered, text below, button at bottom.",
+            "changes_from_previous_cut": "Transitioned to lesson content with visual diagram and instructional text."
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Understand the risk of loose electrical connections.", "status": "inferred" },
+            "key_message": { "value": "Loose plugs cause overheating and fires.", "status": "explicit" },
+            "learner_action": { "value": "Acknowledge the tip and click 'UNDERSTAND'.", "status": "explicit" }
+          },
+          "vr_requirements": [
+            { "requirement": "Display lesson title 'Lesson'.", "status": "explicit", "source": "PAGE_001/CUT_003" },
+            { "requirement": "Display illustration or 3D model of plug and socket.", "status": "inferred", "source": "PAGE_001/CUT_003" },
+            { "requirement": "Display Tip #1 and dialogue text.", "status": "explicit", "source": "PAGE_001/CUT_003" },
+            { "requirement": "Provide an 'UNDERSTAND' button.", "status": "explicit", "source": "PAGE_001/CUT_003" }
+          ],
+          "unknowns": ["Should the plug/socket be a static illustration or an interactive 3D object?"],
+          "clarification_questions": ["Is the plug and socket illustration meant to be a 3D interactive object or a 2D UI panel?"]
+        },
+        {
+          "cut_id": "CUT_004",
+          "reading_order": 4,
+          "source_region": { "description": "Bottom-left panel" },
+          "text_content": {
+            "heading": { "text": null, "status": "unknown" },
+            "script": [
+              { "text": "Tip #2: Never overload an electrical socket with too many plugs", "status": "explicit" }
+            ],
+            "tips": [],
+            "dialogue": [
+              { "text": "Too much current will cause the wires to get hot. If the cord, plug or outlet feels warm, it may be overloaded, and can be a fire hazard.", "status": "explicit" }
+            ],
+            "actions": [
+              { "text": "Click \"UNDERSTAND\" to proceed to a next step.", "status": "explicit" }
+            ],
+            "ui_labels": [
+              { "text": "UNDERSTAND", "status": "explicit" }
+            ]
+          },
+          "visual_analysis": {
+            "summary": "Illustration of a socket with multiple plugs (overloaded).",
+            "objects": ["Title text 'Lesson'", "Socket with multiple plugs/cords attached", "Button labeled 'UNDERSTAND'"],
+            "relationships": ["Multiple plugs are shown attached to one socket"],
+            "layout": "Illustration centered, text below, button at bottom.",
+            "changes_from_previous_cut": "Visual changed to show multiple plugs; text changed to Tip #2."
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Identify the hazards of overloading a socket.", "status": "inferred" },
+            "key_message": { "value": "Overloading sockets causes overheating and fire hazards.", "status": "explicit" },
+            "learner_action": { "value": "Acknowledge the tip and click 'UNDERSTAND'.", "status": "explicit" }
+          },
+          "vr_requirements": [
+            { "requirement": "Display Tip #2 and dialogue text.", "status": "explicit", "source": "PAGE_001/CUT_004" },
+            { "requirement": "Display illustration of an overloaded socket.", "status": "inferred", "source": "PAGE_001/CUT_004" },
+            { "requirement": "Provide an 'UNDERSTAND' button.", "status": "explicit", "source": "PAGE_001/CUT_004" }
+          ],
+          "unknowns": ["Is this a static illustration or interactive?"],
+          "clarification_questions": []
+        },
+        {
+          "cut_id": "CUT_005",
+          "reading_order": 5,
+          "source_region": { "description": "Bottom-center panel" },
+          "text_content": {
+            "heading": { "text": null, "status": "unknown" },
+            "script": [
+              { "text": "Tip #3: Replace or repair damaged socket", "status": "explicit" }
+            ],
+            "tips": [],
+            "dialogue": [
+              { "text": "Irregular operation is a sign of damage to electrical parts. Damaged socket can become a shock or fire hazard.", "status": "explicit" }
+            ],
+            "actions": [
+              { "text": "Click \"UNDERSTAND\" to proceed to a next step.", "status": "explicit" }
+            ],
+            "ui_labels": [
+              { "text": "UNDERSTAND", "status": "explicit" }
+            ]
+          },
+          "visual_analysis": {
+            "summary": "Illustration of a damaged socket.",
+            "objects": ["Title text 'Lesson'", "Damaged socket (cracked or broken appearance)", "Button labeled 'UNDERSTAND'"],
+            "relationships": ["Socket is the focal point with visible damage markers"],
+            "layout": "Illustration centered, text below, button at bottom.",
+            "changes_from_previous_cut": "Visual changed to a damaged socket; text changed to Tip #3."
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Recognize signs of a damaged socket and the need for repair.", "status": "inferred" },
+            "key_message": { "value": "Damaged sockets are shock and fire hazards.", "status": "explicit" },
+            "learner_action": { "value": "Acknowledge the tip and click 'UNDERSTAND'.", "status": "explicit" }
+          },
+          "vr_requirements": [
+            { "requirement": "Display Tip #3 and dialogue text.", "status": "explicit", "source": "PAGE_001/CUT_005" },
+            { "requirement": "Display illustration of a damaged socket.", "status": "inferred", "source": "PAGE_001/CUT_005" },
+            { "requirement": "Provide an 'UNDERSTAND' button.", "status": "explicit", "source": "PAGE_001/CUT_005" }
+          ],
+          "unknowns": [],
+          "clarification_questions": []
+        },
+        {
+          "cut_id": "CUT_006",
+          "reading_order": 6,
+          "source_region": { "description": "Bottom-right panel" },
+          "text_content": {
+            "heading": { "text": null, "status": "unknown" },
+            "script": [
+              { "text": "Tip #4: Keep the junction box away from dust to prevent burn", "status": "explicit" }
+            ],
+            "tips": [],
+            "dialogue": [
+              { "text": "Dust may be a by-product of manufacturing processes involving combustible raw materials, which can cause explosion.", "status": "explicit" }
+            ],
+            "actions": [
+              { "text": "Click \"UNDERSTAND\" to proceed to a next step.", "status": "explicit" }
+            ],
+            "ui_labels": [
+              { "text": "UNDERSTAND", "status": "explicit" }
+            ]
+          },
+          "visual_analysis": {
+            "summary": "Illustration of a junction box near dust/particles.",
+            "objects": ["Title text 'Lesson'", "Junction box", "Dust particles/cloud", "Button labeled 'UNDERSTAND'"],
+            "relationships": ["Dust is visually near the junction box"],
+            "layout": "Illustration centered, text below, button at bottom.",
+            "changes_from_previous_cut": "Visual changed to junction box and dust; text changed to Tip #4."
+          },
+          "instructional_analysis": {
+            "learning_objective": { "value": "Understand the fire/explosion risk of dust near junction boxes.", "status": "inferred" },
+            "key_message": { "value": "Dust near junction boxes can cause explosions.", "status": "explicit" },
+            "learner_action": { "value": "Acknowledge the tip and click 'UNDERSTAND'.", "status": "explicit" }
+          },
+          "vr_requirements": [
+            { "requirement": "Display Tip #4 and dialogue text.", "status": "explicit", "source": "PAGE_001/CUT_006" },
+            { "requirement": "Display illustration of a junction box and dust.", "status": "inferred", "source": "PAGE_001/CUT_006" },
+            { "requirement": "Provide an 'UNDERSTAND' button.", "status": "explicit", "source": "PAGE_001/CUT_006" }
+          ],
+          "unknowns": [],
+          "clarification_questions": []
+        }
+      ]
+    }
+  ],
+  "global_notes": [
+    "The page layout is a 2x3 grid of CUTs.",
+    "All CUTs follow a consistent structure: Visual (top), SCRIPT (middle), ACTION (bottom).",
+    "Buttons in the visuals are represented as UI mock-ups."
+  ],
+  "validation": {
+    "all_supplied_pages_accounted_for": true,
+    "all_detected_cuts_accounted_for": true,
+    "text_review_completed": true,
+    "visual_review_completed": true,
+    "json_valid": true,
+    "issues": [
+      "In CUT_001, the word 'dedicated' appears to be missing 'is' before it (e.g., 'This training dedicated to...'). Preserved exactly as written.",
+      "In CUT_001, ACTION text says 'proceed to a next step' and 'proceed to next module'. Preserved exactly.",
+      "Input modality for UI interactions is unknown."
+    ]
+  }
+}

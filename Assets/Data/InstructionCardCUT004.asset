@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eff2ab1bcf5a38344bad360376836461, type: 3}
+  m_Name: InstructionCardCUT004
+  m_EditorClassIdentifier: Assembly-CSharp::InstructionCardData
+  title: '"CUT: 4"'
+  tipScript: '"Tip #2: Never overload an electrical socket with too many plugs"'
+  dialogueBody: '"Too much current will cause the wires to get hot. If the cord, plug, or outlet feels warm, it may be overloaded, and can be a fire hazard."'
+  illustration: {fileID: 0}
+  buttonLabels:
+  - '"UNDERSTAND"'

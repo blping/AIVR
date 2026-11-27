@@ -1,0 +1,628 @@
+{
+  "storyboard_id": "ELECTRICAL_SAFETY_TRAINING_VR",
+  "document": {
+    "project_title": "Electrical Safety Training VR",
+    "page_count_declared": 10,
+    "pages_supplied": [
+      1
+    ],
+    "pages_processed": [
+      1
+    ]
+  },
+  "pages": [
+    {
+      "page_id": "PAGE_001",
+      "page_number": 1,
+      "cuts_detected": 6,
+      "frames": [
+        {
+          "cut_id": "CUT_001",
+          "reading_order": 1,
+          "source_region": {
+            "description": "Top-left panel; first row, first column"
+          },
+          "screen_heading": "Electrical Safety Training",
+          "screen_controls": [
+            "SKIP",
+            "NEXT"
+          ],
+          "script": [
+            {
+              "text": "Welcome to the Electrical Safety Training. This training dedicated to such important topic as maintaining safety at the workplace. Helping employee eliminate hazardous conditions and avoiding them.",
+              "status": "explicit"
+            }
+          ],
+          "tips": [],
+          "dialogue": [],
+          "actions": [
+            {
+              "text": "Click \"NEXT\" to proceed to a next step.",
+              "status": "explicit"
+            },
+            {
+              "text": "Click \"SKIP\" to proceed to next module.",
+              "status": "explicit"
+            }
+          ],
+          "visual": {
+            "summary": "A welcome/title screen with the handwritten title “Electrical Safety Training”, three horizontal placeholder lines, and two buttons at the lower right.",
+            "objects": [
+              "One rectangular content panel",
+              "Three horizontal text-placeholder lines",
+              "One button labelled SKIP",
+              "One button labelled NEXT"
+            ],
+            "relationships": [
+              "The title is positioned above the horizontal lines.",
+              "SKIP and NEXT are positioned below the content panel, toward the right."
+            ],
+            "layout": "Screen mock-up occupies the upper portion of the CUT; SCRIPT and ACTION text are below it.",
+            "changes_from_previous_cut": null,
+            "visual_type": "UI mock-up"
+          },
+          "instructional": {
+            "learning_objective": {
+              "value": "Introduce the Electrical Safety Training and its workplace-safety purpose.",
+              "status": "inferred"
+            },
+            "key_message": {
+              "value": "The training concerns maintaining workplace safety and eliminating or avoiding hazardous conditions.",
+              "status": "explicit"
+            },
+            "learner_action": {
+              "value": "Choose NEXT to proceed to a next step, or SKIP to proceed to next module.",
+              "status": "explicit"
+            },
+            "sequence_role": "Introduction / entry screen"
+          },
+          "requirements": [
+            {
+              "id": "REQ-001",
+              "description": "Provide a welcome screen titled “Electrical Safety Training”.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_001"
+            },
+            {
+              "id": "REQ-002",
+              "description": "Provide a NEXT control whose stated action is to proceed to a next step.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_001"
+            },
+            {
+              "id": "REQ-003",
+              "description": "Provide a SKIP control whose stated action is to proceed to next module.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_001"
+            },
+            {
+              "id": "REQ-004",
+              "description": "The exact destination and state-handling behavior for NEXT and SKIP must be defined from the full flow or clarified.",
+              "status": "unknown",
+              "source": "PAGE_001/CUT_001"
+            }
+          ],
+          "unknowns": [
+            "The visible horizontal lines are not readable copy; they appear to be placeholders, but their intended content is not specified.",
+            "The destination of SKIP (“next module”) is not defined on this page.",
+            "The destination/state reached by NEXT is described only as “a next step”."
+          ],
+          "clarification_questions": [
+            "Does SKIP bypass only the welcome/lesson introduction, or does it skip a larger module?"
+          ]
+        },
+        {
+          "cut_id": "CUT_002",
+          "reading_order": 2,
+          "source_region": {
+            "description": "Top-middle panel; first row, second column"
+          },
+          "screen_heading": "Lesson",
+          "screen_controls": [
+            "START LESSON"
+          ],
+          "script": [
+            {
+              "text": "Before we get into the practical sessions, let's learn some electrical safety lessons.",
+              "status": "explicit"
+            }
+          ],
+          "tips": [],
+          "dialogue": [],
+          "actions": [
+            {
+              "text": "Click \"START LESSON\" to proceed to a next step.",
+              "status": "explicit"
+            }
+          ],
+          "visual": {
+            "summary": "A lesson introduction screen with the handwritten heading “Lesson”, three horizontal placeholder lines, and a START LESSON button.",
+            "objects": [
+              "One rectangular content panel",
+              "Three horizontal text-placeholder lines",
+              "One button labelled START LESSON"
+            ],
+            "relationships": [
+              "The heading is at the upper left of the content panel.",
+              "The START LESSON button is below the panel, toward the right."
+            ],
+            "layout": "Screen mock-up occupies the upper portion of the CUT; SCRIPT and ACTION text are below it.",
+            "changes_from_previous_cut": "Moves from the welcome screen to a lesson-introduction screen; the two welcome controls are replaced by START LESSON.",
+            "visual_type": "UI mock-up"
+          },
+          "instructional": {
+            "learning_objective": {
+              "value": "Prepare the learner to study electrical safety lessons before practical sessions.",
+              "status": "inferred"
+            },
+            "key_message": {
+              "value": "The learner should learn electrical safety lessons before practical sessions.",
+              "status": "explicit"
+            },
+            "learner_action": {
+              "value": "Click START LESSON to proceed to a next step.",
+              "status": "explicit"
+            },
+            "sequence_role": "Lesson introduction / transition to lesson content"
+          },
+          "requirements": [
+            {
+              "id": "REQ-005",
+              "description": "Provide a lesson introduction screen titled “Lesson”.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_002"
+            },
+            {
+              "id": "REQ-006",
+              "description": "Provide a START LESSON control whose stated action is to proceed to a next step.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_002"
+            },
+            {
+              "id": "REQ-007",
+              "description": "The exact destination after START LESSON is not identified on this page.",
+              "status": "unknown",
+              "source": "PAGE_001/CUT_002"
+            }
+          ],
+          "unknowns": [
+            "The three horizontal lines contain no legible text in the supplied image.",
+            "The exact next screen/state is not named."
+          ]
+        },
+        {
+          "cut_id": "CUT_003",
+          "reading_order": 3,
+          "source_region": {
+            "description": "Top-right panel; first row, third column"
+          },
+          "screen_heading": "Lesson 1",
+          "screen_controls": [
+            "UNDERSTAND"
+          ],
+          "script": [
+            {
+              "text": "Tip #1: Make sure electrical plugs fit snugly into outlets",
+              "status": "explicit"
+            },
+            {
+              "text": "Loose-fitting plugs can cause overheating and fires. A loose connection cannot carry much current without getting hot.",
+              "status": "explicit"
+            }
+          ],
+          "tips": [
+            {
+              "text": "Tip #1: Make sure electrical plugs fit snugly into outlets",
+              "status": "explicit"
+            }
+          ],
+          "dialogue": [
+            {
+              "text": "Loose-fitting plugs can cause overheating and fires. A loose connection cannot carry much current without getting hot.",
+              "status": "explicit"
+            }
+          ],
+          "actions": [
+            {
+              "text": "Click \"UNDERSTAND\" to proceed to a next step.",
+              "status": "explicit"
+            }
+          ],
+          "visual": {
+            "summary": "A lesson screen labelled “Lesson 1”, with a small drawing of an electrical plug inserted into or positioned at an outlet, three horizontal text-placeholder lines, and an UNDERSTAND button.",
+            "objects": [
+              "One lesson content panel",
+              "One hand-drawn plug-and-outlet illustration",
+              "Three horizontal text-placeholder lines",
+              "One button labelled UNDERSTAND"
+            ],
+            "relationships": [
+              "The plug/outlet illustration is near the upper centre of the content panel.",
+              "The UNDERSTAND button is below the panel, toward the right."
+            ],
+            "layout": "Lesson title and illustration appear above the horizontal lines; SCRIPT and ACTION text are below the mock-up.",
+            "changes_from_previous_cut": "The generic lesson introduction is replaced by Lesson 1 content and an UNDERSTAND control.",
+            "visual_type": "UI mock-up with hand-drawn electrical illustration"
+          },
+          "instructional": {
+            "learning_objective": {
+              "value": "Recognize the importance of a snug electrical plug-to-outlet fit.",
+              "status": "inferred"
+            },
+            "key_message": {
+              "value": "Loose-fitting plugs can cause overheating and fires; loose connections can get hot.",
+              "status": "explicit"
+            },
+            "learner_action": {
+              "value": "Review the tip/dialogue and click UNDERSTAND to proceed.",
+              "status": "explicit"
+            },
+            "sequence_role": "Instruction / safety tip 1"
+          },
+          "requirements": [
+            {
+              "id": "REQ-008",
+              "description": "Present Lesson 1 with Tip #1 and its accompanying dialogue exactly as supplied.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_003"
+            },
+            {
+              "id": "REQ-009",
+              "description": "Show an electrical plug/outlet illustration associated with Lesson 1.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_003"
+            },
+            {
+              "id": "REQ-010",
+              "description": "Provide an UNDERSTAND control to proceed to a next step.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_003"
+            },
+            {
+              "id": "REQ-011",
+              "description": "Any physical plug insertion interaction is not specified; do not implement it solely from the illustration.",
+              "status": "unknown",
+              "source": "PAGE_001/CUT_003"
+            }
+          ],
+          "unknowns": [
+            "The page does not specify whether the plug illustration is animated or interactive.",
+            "The destination after UNDERSTAND is not specified."
+          ]
+        },
+        {
+          "cut_id": "CUT_004",
+          "reading_order": 4,
+          "source_region": {
+            "description": "Bottom-left panel; second row, first column"
+          },
+          "screen_heading": "Lesson 2",
+          "screen_controls": [
+            "UNDERSTAND"
+          ],
+          "script": [
+            {
+              "text": "Tip #2: Never overload an electrical socket with too many plugs",
+              "status": "explicit"
+            },
+            {
+              "text": "Too much current will cause the wires to get hot. If the cord, plug, or outlet feels warm, it may be overloaded, and can be a fire hazard.",
+              "status": "explicit"
+            }
+          ],
+          "tips": [
+            {
+              "text": "Tip #2: Never overload an electrical socket with too many plugs",
+              "status": "explicit"
+            }
+          ],
+          "dialogue": [
+            {
+              "text": "Too much current will cause the wires to get hot. If the cord, plug, or outlet feels warm, it may be overloaded, and can be a fire hazard.",
+              "status": "explicit"
+            }
+          ],
+          "actions": [
+            {
+              "text": "Click \"UNDERSTAND\" to proceed to a next step.",
+              "status": "explicit"
+            }
+          ],
+          "visual": {
+            "summary": "A lesson screen labelled “Lesson 2”, with a hand-drawn illustration of multiple plugs connected to one electrical socket, three horizontal text-placeholder lines, and an UNDERSTAND button.",
+            "objects": [
+              "One lesson content panel",
+              "One hand-drawn multi-plug/socket illustration",
+              "Three horizontal text-placeholder lines",
+              "One button labelled UNDERSTAND"
+            ],
+            "relationships": [
+              "The multi-plug/socket illustration is near the upper centre of the content panel.",
+              "The UNDERSTAND button is below the panel, toward the right."
+            ],
+            "layout": "Lesson title and illustration appear above the horizontal lines; SCRIPT and ACTION text are below the mock-up.",
+            "changes_from_previous_cut": "The lesson number and illustration change to Lesson 2 and a multi-plug/socket example; the UNDERSTAND control remains.",
+            "visual_type": "UI mock-up with hand-drawn electrical illustration"
+          },
+          "instructional": {
+            "learning_objective": {
+              "value": "Recognize the fire hazard associated with overloading an electrical socket.",
+              "status": "inferred"
+            },
+            "key_message": {
+              "value": "Never overload an electrical socket with too many plugs; excessive current can heat wires and indicate a fire hazard.",
+              "status": "explicit"
+            },
+            "learner_action": {
+              "value": "Review the tip/dialogue and click UNDERSTAND to proceed.",
+              "status": "explicit"
+            },
+            "sequence_role": "Instruction / safety tip 2"
+          },
+          "requirements": [
+            {
+              "id": "REQ-012",
+              "description": "Present Lesson 2 with Tip #2 and its accompanying dialogue exactly as supplied.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_004"
+            },
+            {
+              "id": "REQ-013",
+              "description": "Show an illustration of multiple plugs connected to an electrical socket.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_004"
+            },
+            {
+              "id": "REQ-014",
+              "description": "Provide an UNDERSTAND control to proceed to a next step.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_004"
+            }
+          ],
+          "unknowns": [
+            "The exact number/type of plugs in the sketch is not reliably specified as a numeric asset requirement.",
+            "No learner manipulation or socket-load simulation is described."
+          ]
+        },
+        {
+          "cut_id": "CUT_005",
+          "reading_order": 5,
+          "source_region": {
+            "description": "Bottom-middle panel; second row, second column"
+          },
+          "screen_heading": "Lesson 3",
+          "screen_controls": [
+            "UNDERSTAND"
+          ],
+          "script": [
+            {
+              "text": "Tip #3: Replace or repair damaged socket",
+              "status": "explicit"
+            },
+            {
+              "text": "Irregular operation is a sign of damage to electrical parts. Damaged socket can become a shock or fire hazard.",
+              "status": "explicit"
+            }
+          ],
+          "tips": [
+            {
+              "text": "Tip #3: Replace or repair damaged socket",
+              "status": "explicit"
+            }
+          ],
+          "dialogue": [
+            {
+              "text": "Irregular operation is a sign of damage to electrical parts. Damaged socket can become a shock or fire hazard.",
+              "status": "explicit"
+            }
+          ],
+          "actions": [
+            {
+              "text": "Click \"UNDERSTAND\" to proceed to a next step.",
+              "status": "explicit"
+            }
+          ],
+          "visual": {
+            "summary": "A lesson screen labelled “Lesson 3”, with a left-to-right illustration showing a damaged electrical socket/part and an arrow pointing toward a socket illustration, three horizontal text-placeholder lines, and an UNDERSTAND button.",
+            "objects": [
+              "One lesson content panel",
+              "One hand-drawn damaged electrical component/socket illustration on the left",
+              "One right-pointing arrow",
+              "One hand-drawn socket illustration on the right",
+              "Three horizontal text-placeholder lines",
+              "One button labelled UNDERSTAND"
+            ],
+            "relationships": [
+              "The arrow points from the left illustration toward the right illustration.",
+              "The UNDERSTAND button is below the panel, toward the right."
+            ],
+            "layout": "Lesson title and before/after-like illustration appear above the horizontal lines; SCRIPT and ACTION text are below the mock-up.",
+            "changes_from_previous_cut": "The illustration changes from an overloaded socket example to a damaged-component-to-socket illustration; lesson number advances to 3.",
+            "visual_type": "UI mock-up with hand-drawn diagram"
+          },
+          "instructional": {
+            "learning_objective": {
+              "value": "Recognize damaged electrical sockets/components as a hazard and understand the stated need to replace or repair a damaged socket.",
+              "status": "inferred"
+            },
+            "key_message": {
+              "value": "Irregular operation can indicate damage; a damaged socket can become a shock or fire hazard.",
+              "status": "explicit"
+            },
+            "learner_action": {
+              "value": "Review the tip/dialogue and click UNDERSTAND to proceed.",
+              "status": "explicit"
+            },
+            "sequence_role": "Instruction / safety tip 3"
+          },
+          "requirements": [
+            {
+              "id": "REQ-015",
+              "description": "Present Lesson 3 with Tip #3 and its accompanying dialogue exactly as supplied.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_005"
+            },
+            {
+              "id": "REQ-016",
+              "description": "Show a diagram with a left-side damaged electrical part/socket, a right-pointing arrow, and a socket illustration on the right.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_005"
+            },
+            {
+              "id": "REQ-017",
+              "description": "Provide an UNDERSTAND control to proceed to a next step.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_005"
+            }
+          ],
+          "unknowns": [
+            "The sketch does not define a specific repair procedure or replacement animation.",
+            "The exact physical condition of the damaged component is not specified."
+          ]
+        },
+        {
+          "cut_id": "CUT_006",
+          "reading_order": 6,
+          "source_region": {
+            "description": "Bottom-right panel; second row, third column"
+          },
+          "screen_heading": "Lesson 4",
+          "screen_controls": [
+            "UNDERSTAND"
+          ],
+          "script": [
+            {
+              "text": "Tip #4: Keep the junction box away from dust to prevent burn",
+              "status": "explicit"
+            },
+            {
+              "text": "Dust may be a by-product of manufacturing processes involving combustible raw materials, which can cause explosion.",
+              "status": "explicit"
+            }
+          ],
+          "tips": [
+            {
+              "text": "Tip #4: Keep the junction box away from dust to prevent burn",
+              "status": "explicit"
+            }
+          ],
+          "dialogue": [
+            {
+              "text": "Dust may be a by-product of manufacturing processes involving combustible raw materials, which can cause explosion.",
+              "status": "explicit"
+            }
+          ],
+          "actions": [
+            {
+              "text": "Click \"UNDERSTAND\" to proceed to a next step.",
+              "status": "explicit"
+            }
+          ],
+          "visual": {
+            "summary": "A lesson screen labelled “Lesson 4”, with a hand-drawn junction-box-like electrical enclosure and a circular dust/material symbol to its right, three horizontal text-placeholder lines, and an UNDERSTAND button.",
+            "objects": [
+              "One lesson content panel",
+              "One hand-drawn junction-box-like enclosure/electrical component",
+              "One circular symbol to the right of the enclosure",
+              "Three horizontal text-placeholder lines",
+              "One button labelled UNDERSTAND"
+            ],
+            "relationships": [
+              "The circular symbol is positioned to the right of the enclosure illustration.",
+              "The UNDERSTAND button is below the panel, toward the right."
+            ],
+            "layout": "Lesson title and illustration appear above the horizontal lines; SCRIPT and ACTION text are below the mock-up.",
+            "changes_from_previous_cut": "The illustration changes to a junction-box/dust-related example and lesson number advances to 4.",
+            "visual_type": "UI mock-up with hand-drawn electrical illustration"
+          },
+          "instructional": {
+            "learning_objective": {
+              "value": "Recognize the stated concern about dust around junction boxes and combustible dust-related explosion risk.",
+              "status": "inferred"
+            },
+            "key_message": {
+              "value": "The storyboard advises keeping the junction box away from dust and explains that dust from manufacturing processes involving combustible raw materials can cause explosion.",
+              "status": "explicit"
+            },
+            "learner_action": {
+              "value": "Review the tip/dialogue and click UNDERSTAND to proceed.",
+              "status": "explicit"
+            },
+            "sequence_role": "Instruction / safety tip 4"
+          },
+          "requirements": [
+            {
+              "id": "REQ-018",
+              "description": "Present Lesson 4 with Tip #4 and its accompanying dialogue exactly as supplied.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_006"
+            },
+            {
+              "id": "REQ-019",
+              "description": "Show a junction-box-like illustration with a circular symbol to its right.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_006"
+            },
+            {
+              "id": "REQ-020",
+              "description": "Provide an UNDERSTAND control to proceed to a next step.",
+              "status": "explicit",
+              "source": "PAGE_001/CUT_006"
+            }
+          ],
+          "unknowns": [
+            "The circular symbol is not labelled; its exact meaning should not be asserted beyond its visual association with the dust/junction-box lesson.",
+            "The wording “prevent burn” is preserved as shown; the source does not clarify whether additional words are missing.",
+            "No dust simulation, cleaning interaction, enclosure placement task, or explosion effect is specified."
+          ]
+        }
+      ]
+    }
+  ],
+  "global_notes": [
+    {
+      "value": "Page layout is a 3-column by 2-row grid. Reading order is left-to-right, then top-to-bottom.",
+      "status": "explicit",
+      "source": "PAGE_001"
+    },
+    {
+      "value": "The page presents a welcome screen, a generic lesson introduction, and four consecutive electrical-safety lesson screens.",
+      "status": "inferred",
+      "source": "PAGE_001/CUT_001-CUT_006"
+    },
+    {
+      "value": "The supplied page is labelled PAGE 1 / 10. Pages 2–10 are not present in this submission.",
+      "status": "explicit",
+      "source": "PAGE_001"
+    }
+  ],
+  "validation": {
+    "all_supplied_pages_accounted_for": true,
+    "all_detected_cuts_accounted_for": true,
+    "text_review_completed": true,
+    "visual_review_completed": true,
+    "json_valid": true,
+    "issues": [
+      {
+        "status": "UNVERIFIED",
+        "issue": "Only 1 of 10 declared pages is available; document-level completeness cannot be established."
+      },
+      {
+        "status": "UNVERIFIED",
+        "issue": "Three horizontal lines inside several screen mock-ups are not legible as text and are treated as visual placeholders, not transcribed content."
+      },
+      {
+        "status": "UNVERIFIED",
+        "issue": "Exact navigation destinations for NEXT, SKIP, START LESSON, and UNDERSTAND are not fully defined."
+      },
+      {
+        "status": "UNVERIFIED",
+        "issue": "No interaction modality (gaze, controller, hand tracking, ray, or other) is specified."
+      },
+      {
+        "status": "UNVERIFIED",
+        "issue": "No final 3D asset, animation, audio, dimensions, or Unity transform specifications are provided."
+      }
+    ]
+  }
+}

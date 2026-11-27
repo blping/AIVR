@@ -5,7 +5,7 @@
   "providers": {
     "ollama": {
       "settings": {
-        "baseURL": "http://192.168.100.119:11434/v1"
+        "baseURL": "http://192.168.100.130:11434/v1"
       }
     }
   },
@@ -20,7 +20,8 @@
           "D:\\AIVR\\testMCP2"
         ],
         "cwd": "D:\\AIVR\\testMCP2",
-        "codemode": false
+        "codemode": false,
+        "timeout": 36000
       },
       "metavr": {
         "type": "local",

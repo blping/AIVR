@@ -1,0 +1,13 @@
+CHUNK_00 — Project & Scene Audit
+Objective: Inspect the existing Unity project to understand available UI frameworks, input systems, and scene structure.
+
+Source References: N/A (Project setup)
+
+Tasks:
+
+Read AGENTS.md.
+Inspect Unity project for existing Canvas/UI setups (XR Interaction Toolkit, World Space UI, etc.).
+Inspect input system (Controller, Hand tracking, Gaze).
+Acceptance Criteria: A brief report on existing UI prefabs and input methods to be reused.
+
+Stop Condition: Stop after audit. Do not create assets yet.

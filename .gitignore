@@ -28,3 +28,12 @@ Thumbs.db
 
 # Crash reports
 sysinfo.txt
+
+# BIM project files
+BC_CAVE/
+
+# Large 3D model files
+*.glb
+*.fbx
+*.nwd
+*.nwc

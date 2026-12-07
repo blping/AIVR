@@ -1,6 +1,34 @@
 
 {
   "$schema": "https://opencode.ai/config.json",
+  "default_agent": "orchestrator",
+  "agents": {
+    "orchestrator": {
+      "mode": "primary",
+      "permissions": [
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "storyboard-analyst",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "unity-worker",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "reviewer",
+          "effect": "allow"
+        }
+      ]
+    }
+  },
   "model": "ollama/gpt-oss:120b",
   "providers": {
     "ollama": {

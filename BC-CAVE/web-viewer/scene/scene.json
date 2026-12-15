@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "revision": "c3652e3d7e81b632",
+  "floor": "L06",
+  "coordinates": {
+    "unit": "metre",
+    "up": "Y",
+    "handedness": "right",
+    "sourceOriginFbxZUpMetres": [
+      -2.1,
+      -2.35,
+      16.5
+    ]
+  },
+  "viewpoints": {
+    "overview": {
+      "position": [
+        141,
+        113,
+        3
+      ],
+      "target": [
+        48,
+        1,
+        -37
+      ]
+    },
+    "walkthrough": {
+      "position": [
+        72,
+        1.65,
+        -34
+      ],
+      "target": [
+        56,
+        1.65,
+        -34
+      ]
+    }
+  },
+  "layers": [
+    {
+      "id": "architecture",
+      "name": "Architecture",
+      "url": "L06-architecture-7002aac97f6b.glb",
+      "initial": true,
+      "elements": 1342,
+      "triangles": 513743,
+      "bytes": 7104788,
+      "sha256": "e11e46dd6c95eec6b8c91366af552fc6688784c2913343ffa76a9f8f9a3be2fc",
+      "bounds": [
+        [
+          -1.602172838843785e-08,
+          -3.0500000427246086,
+          -76.4997484008789
+        ],
+        [
+          99.90000249023437,
+          5.550000604248048,
+          0.0011179729461670007
+        ]
+      ]
+    },
+    {
+      "id": "structure",
+      "name": "Structure",
+      "url": "L06-structure-06e198652805.glb",
+      "initial": true,
+      "elements": 306,
+      "triangles": 7994,
+      "bytes": 277380,
+      "sha256": "aa9de02efb30b8744c3dee524cf9c4e7b18b64334e5e41ca1488571726ee8c41",
+      "bounds": [
+        [
+          1.799971165895462,
+          -3.2499994628906244,
+          -74.72540554199219
+        ],
+        [
+          98.12676188964844,
+          4.499999578857423,
+          -1.7984209860801696
+        ]
+      ]
+    },
+    {
+      "id": "ventilation",
+      "name": "Ventilation",
+      "url": "L06-ventilation-8c19c13474ee.glb",
+      "initial": true,
+      "elements": 103,
+      "triangles": 23010,
+      "bytes": 358880,
+      "sha256": "1b53ccf81f552a16c4129017e5a217299111516baafa69f4a50368058b71e379",
+      "bounds": [
+        [
+          19.591030979490768,
+          -1.6479492259691142e-07,
+          -74.70609610428572
+        ],
+        [
+          98.10635000018506,
+          4.450000004959119,
+          -9.599746101807622
+        ]
+      ]
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical",
+      "url": "L06-electrical-b898bdf68fa3.glb",
+      "initial": false,
+      "elements": 400,
+      "triangles": 227357,
+      "bytes": 3050900,
+      "sha256": "341ae98bfac60e89a1c3f809d9b584c2ada9c3bfe506ca93ef10040aa10c00be",
+      "bounds": [
+        [
+          0.18561925774926702,
+          -0.010000008869170074,
+          -76.30438074225219
+        ],
+        [
+          99.65438074225312,
+          4.400000000762937,
+          -0.19561925774832378
+        ]
+      ]
+    },
+    {
+      "id": "cold-water",
+      "name": "Cold water",
+      "url": "L06-cold-water-3978d1827b97.glb",
+      "initial": false,
+      "elements": 228,
+      "triangles": 198533,
+      "bytes": 2600108,
+      "sha256": "14e6f0fc2d8157c06aa69c3d735076955f0a4fde741120e1dfd449fb8d619522",
+      "bounds": [
+        [
+          18.481311730957035,
+          -0.369999673461912,
+          -74.5504922082043
+        ],
+        [
+          89.60107763671874,
+          4.499999578857423,
+          -11.332366261291504
+        ]
+      ]
+    },
+    {
+      "id": "fire-protection",
+      "name": "Fire protection",
+      "url": "L06-fire-protection-b52f78972470.glb",
+      "initial": false,
+      "elements": 452,
+      "triangles": 386641,
+      "bytes": 5012364,
+      "sha256": "b0494e9dec4bf4a6097e62d05639f60b8a7652b2b243fde91341e8b052954db4",
+      "bounds": [
+        [
+          3.8717081359863283,
+          -1.6479492259691142e-07,
+          -73.04974503173828
+        ],
+        [
+          95.95000173339844,
+          4.499999578857423,
+          -3.027808388159918
+        ]
+      ]
+    },
+    {
+      "id": "rainwater-harvesting",
+      "name": "Rainwater harvesting",
+      "url": "L06-rainwater-harvesting-9b0af4d044a1.glb",
+      "initial": false,
+      "elements": 233,
+      "triangles": 279793,
+      "bytes": 3662600,
+      "sha256": "fda36f1daf0044da00ef6cc4a30ced32e2b6b3aa3a38d389ca91b38e68d73086",
+      "bounds": [
+        [
+          1.4156374292282483,
+          -1.6479492259691142e-07,
+          -75.01523594688369
+        ],
+        [
+          98.39631332327752,
+          4.499999578857423,
+          -1.438438291687809
+        ]
+      ]
+    },
+    {
+      "id": "sanitary",
+      "name": "Sanitary",
+      "url": "L06-sanitary-71edce100ac3.glb",
+      "initial": false,
+      "elements": 78,
+      "triangles": 65584,
+      "bytes": 860548,
+      "sha256": "3eb51ab7b5ee4c28d4dcc6b0e59634fef92f6aef340212f6baa7a212788bf8aa",
+      "bounds": [
+        [
+          7.765943110656739,
+          -1.1800002319335938,
+          -74.55594611816406
+        ],
+        [
+          97.75859224742018,
+          4.996952966308594,
+          -7.253375122070313
+        ]
+      ]
+    },
+    {
+      "id": "rainwater-downpipes",
+      "name": "Rainwater downpipes",
+      "url": "L06-rainwater-downpipes-ce78f08ebe42.glb",
+      "initial": false,
+      "elements": 1401,
+      "triangles": 792982,
+      "bytes": 10625716,
+      "sha256": "0d42aad458dca82d7133ee36eb66c679ab261e3b63b61e5e9dae44fdd118d69d",
+      "bounds": [
+        [
+          1.9254500007588733,
+          -0.6052859335660994,
+          -74.557983203125
+        ],
+        [
+          97.945163671875,
+          4.999999291992189,
+          -1.9461014703750612
+        ]
+      ]
+    },
+    {
+      "id": "awcs",
+      "name": "AWCS",
+      "url": "L06-awcs-276813c8de48.glb",
+      "initial": false,
+      "elements": 2,
+      "triangles": 952,
+      "bytes": 12952,
+      "sha256": "7cf78a2a14727bd421ce96bcfcc5aa9cb2f74c029dd3f8845d0e6b83ab5458ca",
+      "bounds": [
+        [
+          23.874961578369142,
+          -1.6479492259691142e-07,
+          -61.11387358398438
+        ],
+        [
+          82.19933408203124,
+          3.0000004394531246,
+          -53.264696875000006
+        ]
+      ]
+    },
+    {
+      "id": "facade",
+      "name": "Facade",
+      "url": "L06-facade-eeb457736599.glb",
+      "initial": false,
+      "elements": 1,
+      "triangles": 10000,
+      "bytes": 114252,
+      "sha256": "ffc9d46972f6631ba6dbe0b34ce72cf528ea078ee283908dd764ab9729b8eb54",
+      "bounds": [
+        [
+          -0.10000001678466797,
+          -0.5999995880126949,
+          -76.59974694824218
+        ],
+        [
+          99.99999638671875,
+          6.000001043701172,
+          0.10111811904907242
+        ]
+      ]
+    }
+  ],
+  "sources": {
+    "architecture": {
+      "entry": "BC CAVE/01 ARCHI/BSSB-BC-ARC-LEVEL6.fbx",
+      "sha256": "7002aac97f6b30630b736a6e79f4377dc91f6aec0cdf825cc1ce2cbec6b7895f"
+    },
+    "structure": {
+      "entry": "BC CAVE/02 STRUCTURE/BSSB-BC-STR-LEVEL6.fbx",
+      "sha256": "06e1986528054446a2a86d4969af08b418cdf6aa1b351dab690e66cd394c3ffe"
+    },
+    "ventilation": {
+      "entry": "BC CAVE/03 MEP/ACMV/BSSB-BC-MEP-ACMV-LEVEL6.fbx",
+      "sha256": "8c19c13474eec8e5caf9d5e02a759663279ce61d86407b5372349f2e74678e96"
+    },
+    "electrical": {
+      "entry": "BC CAVE/03 MEP/ELE&ELV/BSSB-BC-MEP-ELE&ELV-LEVEL6.fbx",
+      "sha256": "b898bdf68fa34cdb0b63e6e74b47f4888a77419684762d992828499766d100f3"
+    },
+    "cold-water": {
+      "entry": "BC CAVE/03 MEP/CW/BSSB-BC-MEP-CW-LEVEL6.fbx",
+      "sha256": "3978d1827b97a7c23fa8c56afe8f4160ac0edc6cff99a9383aec88018eab38a1"
+    },
+    "fire-protection": {
+      "entry": "BC CAVE/03 MEP/FP/BSSB-BC-MEP-FP-LEVEL6.fbx",
+      "sha256": "b52f78972470aa94d4bd30d81a99576f5caae10d1a50c8a21fac3d3ce98f9b77"
+    },
+    "rainwater-harvesting": {
+      "entry": "BC CAVE/03 MEP/RWHT/BSSB-BC-MEP-RWHT-LEVEL6.fbx",
+      "sha256": "9b0af4d044a1c2f4d09388a621d0ebd57d2d55393116dc3115bf15a4b1585471"
+    },
+    "sanitary": {
+      "entry": "BC CAVE/03 MEP/SN/BSSB-BC-MEP-SN-LEVEL6.fbx",
+      "sha256": "71edce100ac36d37058792ffaff3be784f77704fbe9aad83fba5f6dc49a948a3"
+    },
+    "rainwater-downpipes": {
+      "entry": "BC CAVE/06 RWDP/BSSB-BC-MEP-RWDP-LEVEL6.fbx",
+      "sha256": "ce78f08ebe42a9f87e56d1a41c45d77db944497f727966b337e812d9398fece7"
+    },
+    "awcs": {
+      "entry": "BC CAVE/03 MEP/AWCS/BSSB-BC-MEP-AWCS-LEVEL6.fbx",
+      "sha256": "276813c8de48cfce237204fd88a0f991481ef3dc88ab70543d5c5429b47a7213"
+    },
+    "facade": {
+      "entry": "BC CAVE/01 ARCHI/FACADE/BSSB-BC-FCD-LEVEL6.fbx",
+      "sha256": "eeb457736599a0d31f08dd6f7193b905ffd2e1c0d576e6ebaaf74bb7171339ad"
+    }
+  }
+}

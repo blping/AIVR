@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "revision": "c0f7634927c199fd",
+  "floor": "L07",
+  "coordinates": {
+    "unit": "metre",
+    "up": "Y",
+    "handedness": "right",
+    "sourceOriginFbxZUpMetres": [
+      47.679998193358834,
+      36.24665294335941,
+      82.19999999999996
+    ]
+  },
+  "viewpoints": {
+    "overview": {
+      "position": [
+        88.44795930750372,
+        16.538960125990698,
+        109.8794262141863
+      ],
+      "target": [
+        0.16977129917198752,
+        -58.49749968109127,
+        -0.4683087962283814
+      ]
+    },
+    "walkthrough": {
+      "position": [
+        0.16977129917198752,
+        -64.14999987487789,
+        -0.4683087962283814
+      ],
+      "target": [
+        6.132205797791067,
+        -64.14999987487789,
+        -0.4683087962283814
+      ]
+    }
+  },
+  "buildingViewpoints": {
+    "overview": {
+      "position": [
+        146.8145281982505,
+        124.79234896851294,
+        183.51816024781314
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "walkthrough": {
+      "position": [
+        0.0,
+        -80.94999999850984,
+        0.0
+      ],
+      "target": [
+        6.191643369985357,
+        -80.94999999850984,
+        0.0
+      ]
+    }
+  },
+  "buildingBounds": [
+    [
+      -50.21999819335992,
+      -82.59999999850984,
+      -38.69777106240848
+    ],
+    [
+      50.21999819335992,
+      82.59999999850984,
+      38.69777106240848
+    ]
+  ],
+  "layers": [
+    {
+      "id": "01-archi-bssb-bc-arc-level7-8a31d00720",
+      "name": "Architecture \u00b7 BSSB-BC-ARC-LEVEL7",
+      "category": "Architecture",
+      "url": "../../models/01 ARCHI/BSSB-BC-ARC-LEVEL7-7bbc773aedb7.glb",
+      "initial": true,
+      "elements": 1022,
+      "triangles": 651074,
+      "bytes": 8600032,
+      "sha256": "866cf12048174ebb042c515fe0d4578a65e2287ecd991ad53986f30424bfb582",
+      "bounds": [
+        [
+          -47.98044927639907,
+          -62.65000028686519,
+          -36.90410992285153
+        ],
+        [
+          49.119553735352106,
+          -52.20000093383785,
+          36.79690682014087
+        ]
+      ]
+    },
+    {
+      "id": "cw-bssb-bc-mep-cw-level7-101ef34451",
+      "name": "Cold water \u00b7 BSSB-BC-MEP-CW-LEVEL7",
+      "category": "Cold water",
+      "url": "../../models/03 MEP/CW/BSSB-BC-MEP-CW-LEVEL7-0e536238a6e5.glb",
+      "initial": false,
+      "elements": 592,
+      "triangles": 338009,
+      "bytes": 4530392,
+      "sha256": "865ea59fd0817b141983edc0148c50c288e068fb7d3adbcf2917c2438869aeb2",
+      "bounds": [
+        [
+          -32.3812603290765,
+          -61.36670000036355,
+          -31.214021069191617
+        ],
+        [
+          48.2612526367193,
+          -52.20000093383785,
+          21.770054978569227
+        ]
+      ]
+    },
+    {
+      "id": "ele-elv-bssb-bc-mep-ele-elv-level7-fd9aaca38f",
+      "name": "Electrical \u00b7 BSSB-BC-MEP-ELE&ELV-LEVEL7",
+      "category": "Electrical",
+      "url": "../../models/03 MEP/ELE&ELV/BSSB-BC-MEP-ELE&ELV-LEVEL7-ac7d75c12296.glb",
+      "initial": false,
+      "elements": 397,
+      "triangles": 317943,
+      "bytes": 4161480,
+      "sha256": "a533ec5a965dd2f42d65018957b61e054682c18a932d962a81f75bb49a3d9d22",
+      "bounds": [
+        [
+          -47.68047592345586,
+          -59.75000075481573,
+          -34.882929516428746
+        ],
+        [
+          48.122878175116874,
+          -58.013000759100876,
+          36.0538376316294
+        ]
+      ]
+    },
+    {
+      "id": "facade-bssb-bc-fcd-level7-7d74e968bb",
+      "name": "Facade \u00b7 BSSB-BC-FCD-LEVEL7",
+      "category": "Facade",
+      "url": "../../models/01 ARCHI/FACADE/BSSB-BC-FCD-LEVEL7-534b50d7d86c.glb",
+      "initial": false,
+      "elements": 1,
+      "triangles": 2964,
+      "bytes": 34928,
+      "sha256": "ba9ae919613ee098d63eaf7cd130663ae9a92f8a721070e2274ff40a561f85d1",
+      "bounds": [
+        [
+          -49.609979081344065,
+          -61.80000100708004,
+          -37.73352441259763
+        ],
+        [
+          49.94952167968804,
+          -59.699998956298785,
+          20.020123625122103
+        ]
+      ]
+    },
+    {
+      "id": "fp-bssb-bc-mep-fp-level7-1ff544b775",
+      "name": "Fire protection \u00b7 BSSB-BC-MEP-FP-LEVEL7",
+      "category": "Fire protection",
+      "url": "../../models/03 MEP/FP/BSSB-BC-MEP-FP-LEVEL7-d10a27f6ab70.glb",
+      "initial": false,
+      "elements": 27,
+      "triangles": 61763,
+      "bytes": 797180,
+      "sha256": "11eae66f83f333a6a5d53fd50b38cb25fa2e64ca340d4041fe63eee1bc47f283",
+      "bounds": [
+        [
+          -38.230449401854926,
+          -61.20000042114253,
+          -32.49059327246091
+        ],
+        [
+          39.92398309562166,
+          -52.20000093383785,
+          32.19690682138065
+        ]
+      ]
+    },
+    {
+      "id": "05-landscape-bssb-bc-lscp-level7-f47dee02d4",
+      "name": "Landscape \u00b7 BSSB-BC-LSCP-LEVEL7",
+      "category": "Landscape",
+      "url": "../../models/05 LANDSCAPE/BSSB-BC-LSCP-LEVEL7-253e6881a1df.glb",
+      "initial": false,
+      "elements": 309,
+      "triangles": 26232,
+      "bytes": 495464,
+      "sha256": "0e7ca0f42d00648434ab0083b37a756022e138ae8f754c88224e650c8a61ec8b",
+      "bounds": [
+        [
+          -47.830449402427135,
+          -62.65000028686519,
+          -33.15340862890622
+        ],
+        [
+          48.169546606445856,
+          -58.67500105590816,
+          36.64690681899646
+        ]
+      ]
+    },
+    {
+      "id": "06-rwdp-bssb-bc-mep-rwdp-level7-2e1169ee01",
+      "name": "Rainwater downpipes \u00b7 BSSB-BC-MEP-RWDP-LEVEL7",
+      "category": "Rainwater downpipes",
+      "url": "../../models/06 RWDP/BSSB-BC-MEP-RWDP-LEVEL7-e195862b9241.glb",
+      "initial": false,
+      "elements": 812,
+      "triangles": 479861,
+      "bytes": 6389264,
+      "sha256": "b6e143d7d8a81ec5542583e06f8021720073763bfd48d9d10b94049f7906c837",
+      "bounds": [
+        [
+          -42.07274626769966,
+          -62.19999984741207,
+          -35.88730687109373
+        ],
+        [
+          48.11434812400544,
+          -52.14999933471675,
+          27.646202942596254
+        ]
+      ]
+    },
+    {
+      "id": "rwht-bssb-bc-mep-rwht-level7-74aa2b55d5",
+      "name": "Rainwater harvesting \u00b7 BSSB-BC-MEP-RWHT-LEVEL7",
+      "category": "Rainwater harvesting",
+      "url": "../../models/03 MEP/RWHT/BSSB-BC-MEP-RWHT-LEVEL7-3fbd2f43b94f.glb",
+      "initial": false,
+      "elements": 84,
+      "triangles": 24804,
+      "bytes": 361324,
+      "sha256": "157275972e23a7ec24fdd68888cace2866e090ea2d5e8a48343ca2d801c36520",
+      "bounds": [
+        [
+          -43.561060052669575,
+          -61.20000042114253,
+          -36.38223418249173
+        ],
+        [
+          48.641100139984935,
+          -60.69500238407236,
+          35.07766639188808
+        ]
+      ]
+    },
+    {
+      "id": "sn-bssb-bc-mep-sn-level7-da1e4ecbcf",
+      "name": "Sanitary \u00b7 BSSB-BC-MEP-SN-LEVEL7",
+      "category": "Sanitary",
+      "url": "../../models/03 MEP/SN/BSSB-BC-MEP-SN-LEVEL7-0ea4572c8622.glb",
+      "initial": false,
+      "elements": 1100,
+      "triangles": 346741,
+      "bytes": 4918568,
+      "sha256": "fda84f469ee8a803168e081007de8f0adc4c6fe18194422d420050ebbe5aa7d5",
+      "bounds": [
+        [
+          -41.98329416961616,
+          -65.7999998748779,
+          -33.701581505664166
+        ],
+        [
+          47.96676828613335,
+          -51.19499948730464,
+          31.344627738891635
+        ]
+      ]
+    },
+    {
+      "id": "02-structure-bssb-bc-str-level7-5bfdc08692",
+      "name": "Structure \u00b7 BSSB-BC-STR-LEVEL7",
+      "category": "Structure",
+      "url": "../../models/02 STRUCTURE/BSSB-BC-STR-LEVEL7-651b00522848.glb",
+      "initial": true,
+      "elements": 1363,
+      "triangles": 609166,
+      "bytes": 10307812,
+      "sha256": "461e27ace0d51625573a8682eecf812fe1c07397eb58fa7c3e4a6ce50da5942e",
+      "bounds": [
+        [
+          -47.97999819564765,
+          -63.25000000228877,
+          -36.90410992285153
+        ],
+        [
+          49.119553735352106,
+          -52.20000093383785,
+          36.79665294755557
+        ]
+      ]
+    },
+    {
+      "id": "acmv-bssb-bc-mep-acmv-level7-32c5f30c25",
+      "name": "Ventilation \u00b7 BSSB-BC-MEP-ACMV-LEVEL7",
+      "category": "Ventilation",
+      "url": "../../models/03 MEP/ACMV/BSSB-BC-MEP-ACMV-LEVEL7-33a5cc07e855.glb",
+      "initial": true,
+      "elements": 80,
+      "triangles": 829719,
+      "bytes": 10642308,
+      "sha256": "8952a42b920d25def06a820f2edc1245cc605f8584aa1bbec2cb5c890f782dd0",
+      "bounds": [
+        [
+          -39.23044940948432,
+          -59.39999999999998,
+          -33.262966221654494
+        ],
+        [
+          48.32590088180472,
+          -53.87099998636242,
+          33.69690683282474
+        ]
+      ]
+    }
+  ],
+  "sources": {
+    "01-archi-bssb-bc-arc-level7-8a31d00720": {
+      "entry": "01 ARCHI/BSSB-BC-ARC-LEVEL7.fbx",
+      "sha256": "7bbc773aedb7ac66b39c57936c0d99fdeda7f2f14133833dcd5c2d3450bbba55",
+      "folder": "01 ARCHI"
+    },
+    "facade-bssb-bc-fcd-level7-7d74e968bb": {
+      "entry": "01 ARCHI/FACADE/BSSB-BC-FCD-LEVEL7.fbx",
+      "sha256": "534b50d7d86c52e6d0050e412b34bf98f94754bf80e5dd6d9fd4a922b7b6286d",
+      "folder": "01 ARCHI/FACADE"
+    },
+    "02-structure-bssb-bc-str-level7-5bfdc08692": {
+      "entry": "02 STRUCTURE/BSSB-BC-STR-LEVEL7.fbx",
+      "sha256": "651b00522848f0361db4a2e527ad374ad85a9c77dc7ebc086c89c49d8bf423fe",
+      "folder": "02 STRUCTURE"
+    },
+    "acmv-bssb-bc-mep-acmv-level7-32c5f30c25": {
+      "entry": "03 MEP/ACMV/BSSB-BC-MEP-ACMV-LEVEL7.fbx",
+      "sha256": "33a5cc07e855319ed682db6f0935b463d6e00d341491c38946388531572e6cde",
+      "folder": "03 MEP/ACMV"
+    },
+    "cw-bssb-bc-mep-cw-level7-101ef34451": {
+      "entry": "03 MEP/CW/BSSB-BC-MEP-CW-LEVEL7.fbx",
+      "sha256": "0e536238a6e5d01c972b02c2b236738c52e81d58dcd929fc3b6976b4e04f875b",
+      "folder": "03 MEP/CW"
+    },
+    "ele-elv-bssb-bc-mep-ele-elv-level7-fd9aaca38f": {
+      "entry": "03 MEP/ELE&ELV/BSSB-BC-MEP-ELE&ELV-LEVEL7.fbx",
+      "sha256": "ac7d75c1229691f642237a2246d2b32c2e22feaead5e982209960c71770bffac",
+      "folder": "03 MEP/ELE&ELV"
+    },
+    "fp-bssb-bc-mep-fp-level7-1ff544b775": {
+      "entry": "03 MEP/FP/BSSB-BC-MEP-FP-LEVEL7.fbx",
+      "sha256": "d10a27f6ab701f15ea68f9ada4306e17354f4466802147d479bb616bb81c0abb",
+      "folder": "03 MEP/FP"
+    },
+    "rwht-bssb-bc-mep-rwht-level7-74aa2b55d5": {
+      "entry": "03 MEP/RWHT/BSSB-BC-MEP-RWHT-LEVEL7.fbx",
+      "sha256": "3fbd2f43b94f1c02a5a007a915d108fe88fa2fbb9a053fef49802abf739dcebb",
+      "folder": "03 MEP/RWHT"
+    },
+    "sn-bssb-bc-mep-sn-level7-da1e4ecbcf": {
+      "entry": "03 MEP/SN/BSSB-BC-MEP-SN-LEVEL7.fbx",
+      "sha256": "0ea4572c862294efc495c5cb9721414acab877cec087c63eeef7b7b73ede1b30",
+      "folder": "03 MEP/SN"
+    },
+    "05-landscape-bssb-bc-lscp-level7-f47dee02d4": {
+      "entry": "05 LANDSCAPE/BSSB-BC-LSCP-LEVEL7.fbx",
+      "sha256": "253e6881a1df186a1a5552774fa0deb24d5275aa18f266c6b2c80df0f2c95a52",
+      "folder": "05 LANDSCAPE"
+    },
+    "06-rwdp-bssb-bc-mep-rwdp-level7-2e1169ee01": {
+      "entry": "06 RWDP/BSSB-BC-MEP-RWDP-LEVEL7.fbx",
+      "sha256": "e195862b92410abbca54f0abe279405e86f2a8236f4f7c7c820d9b9efe38b38f",
+      "folder": "06 RWDP"
+    }
+  }
+}

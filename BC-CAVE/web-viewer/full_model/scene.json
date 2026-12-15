@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "revision": "c695d7e739e0c782",
+  "floor": "Building",
+  "coordinates": {
+    "unit": "metre",
+    "up": "Y",
+    "handedness": "right",
+    "sourceOriginFbxZUpMetres": [
+      47.679998193358834,
+      36.24665294335941,
+      82.19999999999996
+    ]
+  },
+  "viewpoints": {
+    "overview": {
+      "position": [
+        11.52847110904261,
+        11.882012344808288,
+        15.18591719797101
+      ],
+      "target": [
+        3.667280707550592,
+        -4.29999949645992,
+        -2.140570803894011
+      ]
+    },
+    "walkthrough": {
+      "position": [
+        3.667280707550592,
+        -55.47499928741451,
+        -2.140570803894011
+      ],
+      "target": [
+        8.785317796661921,
+        -55.47499928741451,
+        -2.140570803894011
+      ]
+    }
+  },
+  "buildingViewpoints": {
+    "overview": {
+      "position": [
+        146.8145281982505,
+        124.79234896851294,
+        183.51816024781314
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "walkthrough": {
+      "position": [
+        0.0,
+        -80.94999999850984,
+        0.0
+      ],
+      "target": [
+        6.191643369985357,
+        -80.94999999850984,
+        0.0
+      ]
+    }
+  },
+  "buildingBounds": [
+    [
+      -50.21999819335992,
+      -82.59999999850984,
+      -38.69777106240848
+    ],
+    [
+      50.21999819335992,
+      82.59999999850984,
+      38.69777106240848
+    ]
+  ],
+  "layers": [
+    {
+      "id": "01-archi-bssb-bc-arc-transferbeam-dfdbdeaae9",
+      "name": "Architecture \u00b7 BSSB-BC-ARC-TRANSFERBEAM",
+      "category": "Architecture",
+      "url": "models/01 ARCHI/BSSB-BC-ARC-TRANSFERBEAM-8de79f76f2da.glb",
+      "initial": true,
+      "elements": 1,
+      "triangles": 268,
+      "bytes": 3988,
+      "sha256": "da7a7610eb389cba38bb75b56b3f2b6290a6388547098db68dcce0f7899377f1",
+      "bounds": [
+        [
+          -40.81062388763374,
+          -54.19999978637691,
+          -33.20309396826168
+        ],
+        [
+          48.32000253906305,
+          -52.20000093383785,
+          29.246906944213897
+        ]
+      ]
+    },
+    {
+      "id": "facade-bssb-bc-fcd-transferslabcover-2f36108ed5",
+      "name": "Facade \u00b7 BSSB-BC-FCD-TRANSFERSLABCOVER",
+      "category": "Facade",
+      "url": "models/01 ARCHI/FACADE/BSSB-BC-FCD-TRANSFERSLABCOVER-d2c2e60d8c78.glb",
+      "initial": false,
+      "elements": 27,
+      "triangles": 804,
+      "bytes": 25380,
+      "sha256": "0dcf206f119df444faf2198e83d388f8741030e60f960ab8dcfd1543a48cf32d",
+      "bounds": [
+        [
+          -41.28544141693061,
+          -56.6499990783691,
+          -34.12830261083981
+        ],
+        [
+          48.620002832031794,
+          -51.949999914550745,
+          29.847161003051788
+        ]
+      ]
+    },
+    {
+      "id": "02-structure-bssb-bc-str-transferplate-a794f6a92e",
+      "name": "Structure \u00b7 BSSB-BC-STR-TRANSFERPLATE",
+      "category": "Structure",
+      "url": "models/02 STRUCTURE/BSSB-BC-STR-TRANSFERPLATE-754d5185d89d.glb",
+      "initial": true,
+      "elements": 37,
+      "triangles": 1380,
+      "bytes": 38988,
+      "sha256": "68f7084b0dbe3cac4ef0c9acebe482b76475d5e88e709a8a2f940124d15f4c08",
+      "bounds": [
+        [
+          -40.98544112396186,
+          -54.39999920654293,
+          -33.828302317871064
+        ],
+        [
+          48.32000253906305,
+          -52.20000093383785,
+          29.54716071008304
+        ]
+      ]
+    }
+  ],
+  "sources": {
+    "01-archi-bssb-bc-arc-transferbeam-dfdbdeaae9": {
+      "entry": "01 ARCHI/BSSB-BC-ARC-TRANSFERBEAM.fbx",
+      "sha256": "8de79f76f2daca7ef8d63f39cad6cd94fe149b9b2ee5936b2f1a70ec21cf65af",
+      "folder": "01 ARCHI"
+    },
+    "facade-bssb-bc-fcd-transferslabcover-2f36108ed5": {
+      "entry": "01 ARCHI/FACADE/BSSB-BC-FCD-TRANSFERSLABCOVER.fbx",
+      "sha256": "d2c2e60d8c78c620857f8cc4c1d72f36244dec5d8a129a814025988cbdfe6359",
+      "folder": "01 ARCHI/FACADE"
+    },
+    "02-structure-bssb-bc-str-transferplate-a794f6a92e": {
+      "entry": "02 STRUCTURE/BSSB-BC-STR-TRANSFERPLATE.fbx",
+      "sha256": "754d5185d89d584c1b0b6dabd6223b7a31c1ee437f2c9166b665022ce9c120fb",
+      "folder": "02 STRUCTURE"
+    }
+  },
+  "defaultFloor": "Building",
+  "floors": [
+    {
+      "id": "Building",
+      "manifest": "floors/Building/scene.json"
+    },
+    {
+      "id": "L06",
+      "manifest": "floors/L06/scene.json"
+    },
+    {
+      "id": "L07",
+      "manifest": "floors/L07/scene.json"
+    },
+    {
+      "id": "L08",
+      "manifest": "floors/L08/scene.json"
+    }
+  ]
+}

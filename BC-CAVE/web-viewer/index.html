@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BC CAVE · Level 6 Walkthrough</title>
+  <link rel="stylesheet" href="viewer.css">
+  <script type="module" src="viewer.js"></script>
+</head>
+<body>
+  <header><h1>BC CAVE <span id="model-title">Level 6</span></h1><p id="load-status" role="status">Opening model…</p></header>
+  <main>
+    <aside>
+      <div class="actions"><button id="overview" type="button">Overview</button><button id="walk" type="button">Walkthrough</button></div>
+      <fieldset><legend>Model layers</legend><div id="layers"></div></fieldset>
+      <fieldset><legend>Section</legend>
+        <label><input id="section" type="checkbox"> Show section cut</label>
+        <label for="axis">Cut axis</label>
+        <select id="axis"><option value="1">Y · Elevation</option><option value="0">X · East–west</option><option value="2">Z · North–south</option></select>
+        <label for="cut">Cut position <output id="cut-value"></output></label><input id="cut" type="range" disabled>
+        <label><input id="reverse" type="checkbox"> Reverse cut</label>
+      </fieldset>
+      <fieldset><legend>Selected element</legend><p id="selection" aria-live="polite">Click an element in the model.</p><button id="clear" type="button" disabled>Clear selection</button></fieldset>
+    </aside>
+    <section class="stage" aria-label="Model viewport">
+      <canvas id="viewport" tabindex="0" aria-label="Level 6 model. Click to select, drag to look, right or middle drag to pan, and use WASD to move."></canvas>
+      <p class="instructions">Click to select · Drag to look · Right or middle drag to pan · <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move · Scroll to move forward or back</p>
+    </section>
+  </main>
+</body>
+</html>
